@@ -1,0 +1,4 @@
+[build]
+  publish = "."
+
+# No build command: the site is a single static index.html file.
