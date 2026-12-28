@@ -883,27 +883,26 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
   #who .home-services .svc-pill{font-size:.68rem}
 }
 
-/* Who We Are detail — What Defines Us: dark navy purpose panel with
-   Vision, Mission and Core Values, as supplied. The tab panel itself
-   goes transparent so the purpose panel reads as one rounded box. */
-#who-panel-defines{padding:0;background:transparent;border:0}
-.purpose-panel{background:linear-gradient(180deg,#0b3357,#041e36 22%);border:1px solid rgba(0,184,196,.35);border-radius:24px;padding:44px 48px 38px;color:#fff;box-shadow:0 18px 44px rgba(0,0,0,.28)}
-.purpose-head{text-align:center;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
-.purpose-eyebrow{display:block;color:var(--teal-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
-.purpose-head h2{margin:12px 0 10px;font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800}
-.purpose-head p{margin:0;color:#c9dcea;font-size:1.05rem}
-.purpose-section{padding:28px 0;border-bottom:1px solid rgba(255,255,255,.16)}
-.purpose-section:last-child{border-bottom:0;padding-bottom:2px}
-.purpose-section h3{margin:0 0 10px;color:var(--teal-2);font-size:1.25rem}
-.purpose-section p{margin:0;color:#eef6fa;font-size:1.05rem}
-.values-grid{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 48px}
-.values-grid li{display:flex;align-items:center;gap:12px;font-weight:700}
-.values-grid svg{flex:none;width:22px;height:22px;color:var(--teal-2)}
-@media(max-width:720px){
-  .purpose-panel{padding:32px 22px 26px;border-radius:20px}
-  .purpose-head{padding-bottom:22px}
-  .purpose-section{padding:22px 0}
-  .values-grid{grid-template-columns:1fr;gap:14px}
+/* Who We Are detail — What Defines Us: same design as the other
+   detail pages. It sits in the standard translucent tab panel with
+   the standard left-aligned section head (eyebrow, heading, lede).
+   Our Vision and Our Mission are plain paragraphs directly on the
+   panel, like the About Varenix copy and the What We Do detail text
+   (teal sub-heading, light paragraph) — no white boxes. Our Core
+   Values stays as a full-width card below with each value in a
+   teal-soft chip, like the Industries skill chips. */
+.purpose-copy h3{margin:0 0 8px;font-size:1.2rem;color:var(--teal-2)}
+.purpose-copy h3:not(:first-child){margin-top:28px}
+.purpose-copy p{margin:0;color:#c9dcea;font-size:1.05rem;max-width:52rem}
+#who-panel-defines .purpose-values{height:auto;margin-top:32px}
+.values-grid{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.values-grid li{display:flex;align-items:center;gap:10px;min-height:44px;background:var(--teal-soft);color:var(--navy);border-radius:12px;padding:9px 14px;font-weight:700;line-height:1.3}
+.values-grid svg{flex:none;width:20px;height:20px;color:var(--teal)}
+@media(max-width:980px){
+  .values-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .values-grid{grid-template-columns:1fr}
 }
 /* Who We Are detail — Our Leadership: the two co-founder boxes line up
    as equal-height, equal-width cards on desktop, and stack at the same
@@ -1076,14 +1075,10 @@ details p{margin:0;padding-bottom:20px}
 .about-stat{height:auto;padding:14px 18px}
 
 /* Large panels: one padding, one corner radius */
-.svc-panel,.svc-tab-panel,.purpose-panel,.ind-cta,form{border-radius:24px;padding:var(--panel-pad)}
-#who-panel-defines{padding:0}
+.svc-panel,.svc-tab-panel,.ind-cta,form{border-radius:24px;padding:var(--panel-pad)}
 .svc-panel,.service-detail{gap:36px;align-items:stretch}
 .ind-cta{gap:32px;align-items:center}
 .ind-cta .btn{justify-self:end}
-.purpose-section{padding:24px 0}
-.values-grid{gap:16px 48px}
-.values-grid li{align-items:center;min-height:28px}
 .checks{gap:16px 28px;align-items:start}
 .checks li,.svc-checks li,.service-detail li{line-height:1.45}
 .svc-checks,.service-detail ul{gap:12px}
@@ -1170,14 +1165,12 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
   #who .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
   #who .detail-tab-arrow{width:20px;height:20px;font-size:.85rem}
   .dual>div{padding:24px 20px}
-  .svc-panel,.svc-tab-panel,.purpose-panel,.ind-cta,form{padding:22px 18px;border-radius:20px}
-  #who-panel-defines{padding:0}
+  .svc-panel,.svc-tab-panel,.ind-cta,form{padding:22px 18px;border-radius:20px}
   .hero-card{position:static;max-width:none;margin-top:14px;padding:18px 20px}
   .hero-media .main-img,.about-grid img,.why-grid img,.contact-img{border-radius:20px}
   .step{padding:24px 0 4px 28px}
   .step::before{left:0}
   .checks{gap:14px}
-  .values-grid{gap:14px}
   .foot-grid{gap:28px}
   .page-next{padding-bottom:48px}
 }
@@ -1752,32 +1745,28 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
       </div>
       </div>
       <div class="svc-tab-panel" id="who-panel-defines" role="tabpanel" aria-labelledby="who-tab-defines" hidden>
-      <div class="purpose-panel">
-        <div class="purpose-head">
-          <span class="purpose-eyebrow">What Defines Us</span>
-          <h2>Our Purpose. Our Commitment. Our Values.</h2>
-          <p>Building meaningful connections between businesses and technology talent.</p>
-        </div>
-        <div class="purpose-section">
-          <h3>Our Vision</h3>
-          <p>To become a trusted and preferred partner in technology staffing and recruitment, connecting exceptional talent with meaningful opportunities.</p>
-        </div>
-        <div class="purpose-section">
-          <h3>Our Mission</h3>
-          <p>To empower organisations with the right technology talent through responsive recruitment, flexible staffing solutions and lasting partnerships.</p>
-        </div>
-        <div class="purpose-section">
-          <h3>Our Core Values</h3>
-          <ul class="values-grid">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6z"/><path d="m9 11.5 2 2 4-4"/></svg><span>Integrity &amp; Trust</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 15.2c2.6.3 4.5 2 4.5 4.8"/></svg><span>People First</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>Excellence in Delivery</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 1 3.6 10.8c-.7.6-1.1 1.2-1.1 2.2h-5c0-1-.4-1.6-1.1-2.2A6 6 0 0 1 12 3z"/></svg><span>Innovation &amp; Agility</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Partnership &amp; Collaboration</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Continuous Learning &amp; Growth</span></li>
-          </ul>
-        </div>
+      <div class="sec-head">
+        <span class="eyebrow">What Defines Us</span>
+        <h2>Our Purpose. Our Commitment. Our Values.</h2>
+        <p>Building meaningful connections between businesses and technology talent.</p>
       </div>
+      <div class="purpose-copy">
+        <h3>Our Vision</h3>
+        <p>To become a trusted and preferred partner in technology staffing and recruitment, connecting exceptional talent with meaningful opportunities.</p>
+        <h3>Our Mission</h3>
+        <p>To empower organisations with the right technology talent through responsive recruitment, flexible staffing solutions and lasting partnerships.</p>
+      </div>
+      <article class="define-card purpose-values">
+        <h3>Our Core Values</h3>
+        <ul class="values-grid">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6z"/><path d="m9 11.5 2 2 4-4"/></svg><span>Integrity &amp; Trust</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 15.2c2.6.3 4.5 2 4.5 4.8"/></svg><span>People First</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>Excellence in Delivery</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 1 3.6 10.8c-.7.6-1.1 1.2-1.1 2.2h-5c0-1-.4-1.6-1.1-2.2A6 6 0 0 1 12 3z"/></svg><span>Innovation &amp; Agility</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Partnership &amp; Collaboration</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Continuous Learning &amp; Growth</span></li>
+        </ul>
+      </article>
       </div>
       <div class="svc-tab-panel" id="who-panel-leadership" role="tabpanel" aria-labelledby="who-tab-leadership" hidden>
       <div class="sec-head">
