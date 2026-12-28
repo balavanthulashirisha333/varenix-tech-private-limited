@@ -3,50 +3,69 @@
 Company: Varenix Tech Private Limited
 Repo: varenix-tech-private-limited (public)
 Live site: https://varenix.netlify.app/ (Netlify free, public, no login)
+Domain: varenixtech.com
 
-## Current State (17 December 2026)
+## Current State (19 December 2026)
 
-- Ten pages as direct tabs on desktop, inside a hamburger menu
+- Eight main pages as direct tabs on desktop, inside a hamburger menu
   on mobile and tablet, Contact Us last:
-  Home, Who We Are, What We Do, Permanent Recruitment,
-  Contract Staffing, RPO, Industries We Serve, How We Work, Insights, Contact Us.
-  Each tab loads its own page with the full content and details.
-- Home is the brief overview landing page: hero, service strip,
-  video, Who We Are, the dark What We Do explorer (Permanent
-  Recruitment / Contract Staffing / RPO pills), Talent Focus,
-  How We Work, Why Varenix, Insights, employer/candidate panels,
-  Contact Us with the enquiry form, and FAQ — all scrolling on Home.
-- Services: Permanent Recruitment, Contract Staffing, and RPO only.
-- Talent Focus role cards carry no numbering.
-- Home video is a half-width component aligned to the right, with
-  its heading, supporting copy, and button aligned on the left;
-  on narrow screens the copy stacks above the video.
-- Headings and labels follow Title Case consistently; body
-  sentences and FAQ questions keep normal sentence case.
-- Responsive navigation and alignment per device: desktop keeps
-  the light header and one-row pill tabs; mobile and tablet use a
-  slim sticky deep-navy header (white brand left, hamburger right,
-  teal accent edge) opening a navy panel with only the ten tabs as
-  full-width rows, Contact Us last — no contact buttons in the menu.
-  No sideways scrolling.
-- Industries We Serve sliding tiles on Home only (12 industries, original illustrations, no watermark/copyrighted imagery); Industries We Serve page manually scrolled with full details and key skills. Leadership details not included yet.
-- Contact details everywhere (Home and Contact Us enquiry forms,
-  Contact Us page, footer, form notes and email fallbacks):
-  Varenix Tech Private Limited, Hyderabad, Telangana, India,
-  info@varenix.com, +91 76749 33922, +91 77022 33112.
-  Email and both numbers are tappable links.
-- Home-page video, poster, and photos are embedded in the single
-  `index.html` (about 2.9 MB), so the file plays locally on its own
-  and needs no assets folder on Netlify.
+  Home, Who We Are, What We Do, Industries We Serve, How We Work,
+  Insights, Careers, Contact Us. The five services are tabs inside
+  the What We Do parent page; clicking a tab shows that service's
+  full content in place, and Home/footer service links open
+  What We Do at the right tab. Who We Are has the same tab
+  structure (About Varenix / What Defines Us / Our Leadership), and
+  Home What We Do and both detail pages present tabs as
+  compact navy outline cards
+  in a two-column grid with teal arrow circles, last card full
+  width, selected card teal.
+- Services (five): Fulltime (Permanent) Recruitment, Contingent
+  (Contract) Staffing, RPO (Recruitment Process Outsourcing),
+  Executive (Leadership) Hiring, TA / Workforce Advisory — shown
+  in the Home What We Do section, What We Do service tabs, forms,
+  and footer. Explore Our Services is back in the hero and About. The
+  repeating hero checkmark service list and service strip were
+  removed from Home; services appear in the Home What We Do section.
+- Home About Varenix is restored to the initial "Your Talent Partner
+  in Technology" version, with a three-box trust bar: 40+ years
+  collective industry experience, 12 industries, 5 hiring models.
+  Teams in Action and Talent Focus are removed from Home.
+- Why Varenix on Home names Permanent, Contract, Contract to Hire,
+  and RPO.
+- Who We Are has About Varenix, What Defines Us, and Our Leadership
+  section tabs, with content from the company content document,
+  including both co-founders. Prior-employer and removed-service
+  references are omitted from the leadership bios.
+- Industries We Serve: real watermark-free photos embedded in the
+  single file; same slideshow on Home and the Industries page. Home
+  tiles show exactly three skills stacked one below the other;
+  Industries slides are wider/detailed with all six key skills.
+  Both slideshows loop seamlessly after the last slide into
+  the first, uniform size/gap/step, no rewind.
+- Careers tab between Insights and Contact Us, with a candidate form
+  and confidentiality notice (candidate data stored with
+  confidentiality in accordance with applicable government norms).
+- varenixtech.com is shown in contact/footer and as the canonical
+  domain.
+- Contact details: Varenix Tech Private Limited, Hyderabad,
+  Telangana, India, info@varenixtech.com, +91 76749 33922,
+  +91 77022 33112. Email and both numbers are tappable links.
+- Headings and labels follow Title Case; body sentences and FAQ
+  questions keep normal sentence case.
+- Responsive navigation: desktop light header with one-row pill
+  tabs; mobile/tablet slim sticky deep-navy header (white brand,
+  hamburger) opening a navy panel with only the tabs, Contact Us
+  last, no contact buttons in the menu. No page-level sideways
+  scrolling; the Home industries track slides sideways by design.
 - Enquiry form: Netlify Form `varenix-enquiry` with honeypot spam
   protection, plus copy/download and email-app fallbacks addressed
-  to info@varenix.com. The same form appears on Home and Contact Us.
+  to info@varenixtech.com. Careers has its own candidate form.
 
 ## Tech Used
 
 - Single self-contained static site: HTML + CSS + JavaScript in one
-  file (`index.html`). No framework, no build step, no server, no
-  database, no login, no stored data.
+  file (`index.html`, about 2.7 MB). No framework, no build step, no
+  server, no database, no login.
 - System font stack only — no third-party scripts, fonts, or trackers.
 - Content Security Policy (meta tag) confines the page to its own
   content; form posts are allowed only to the site itself for
@@ -57,7 +76,10 @@ Live site: https://varenix.netlify.app/ (Netlify free, public, no login)
 ## Security Notes (Honest Limits)
 
 - Static site with no server, database, or login, so there is very
-  little for an attacker to breach or deface.
+  little for an attacker to breach or deface. Form submissions are
+  stored by Netlify Forms; candidate data confidentiality also
+  depends on who has access to the Netlify account and form
+  notifications — keep that access limited.
 - No website can be guaranteed 100% unhackable or impossible to take
   offline. Remaining layers are account/hosting security: strong
   password + MFA on the GitHub and Netlify accounts, and host
@@ -69,16 +91,52 @@ Live site: https://varenix.netlify.app/ (Netlify free, public, no login)
 
 1. Upload the current `index.html`, `README.md`, and `BUILD_LOG.md`
    to the repo root; Netlify redeploys automatically. Confirm the
-   live site shows the current Home landing page, the ten tabs,
-   and the current contacts, on desktop and on a phone.
+   live site shows the current version on desktop and on a phone.
 2. In Netlify, change the form email notification to
-   info@varenix.com (Forms → Form notifications) and confirm it
-   from that inbox — until then, submissions are stored in Netlify
-   but may not be emailed to the current address.
-3. Submit one test enquiry on the live site and confirm it arrives
-   at info@varenix.com.
-4. Add the custom domain in Netlify (Domain management), point DNS
-   at the registrar to Netlify as instructed there, and confirm
-   HTTPS (SSL) is provisioned.
+   info@varenixtech.com (Forms → Form notifications) and confirm it
+   from that inbox.
+3. Submit one test enquiry and one test Careers submission on the
+   live site and confirm they arrive.
+4. Add varenixtech.com in Netlify (Domain management), point DNS at
+   the registrar to Netlify as instructed there, and confirm HTTPS
+   (SSL) is provisioned.
 5. Keep the repo as the single source of truth: every site change
    goes through the repo, then Netlify redeploys.
+
+## Update — Dec 27, 2026
+
+- Home only: removed the first Explore Our Services button beside
+  Talk to Our Team; trust bar now 40+ Years of Collective Industry
+  Experience / 150,000+ Candidate Network / PAN India Deployment
+  Across Sectors; Home What We Do labels shortened (Fulltime
+  Recruitment, Contract Staffing, RPO, Executive Search, Workforce
+  Advisory), "Open ..." panel links removed, smaller Home buttons;
+  Why Varenix reverted to the previous draft; Insights added GCCs
+  and Contingent Staffing cards. Detailed pages unchanged by this
+  Home pass.
+- Who We Are details: tab buttons shrunk into one left/center/right
+  line; trust-bar boxes changed to white background (Home trust bar
+  stays navy); What Defines Us replaced with the supplied Vision /
+  Mission / Core Values navy panel; Our Leadership boxes aligned
+  uniformly (equal size side by side, stacked on mobile).
+- Exported the updated single-file site as index.html with embedded
+  photos; no separate assets folder needed.
+- Removed the "Each Industry, in Detail" heading from the
+  Industries We Serve details screen; slides and controls unchanged.
+- Insights detailed page now also contains the Home GCCs and
+  Contingent Staffing cards with working Read More expansion.
+- Unified small button sizes across Home and all detailed pages
+  (CTAs, tab cards, slideshow arrows, Read More links, menu and FAQ
+  toggles); layouts unchanged.
+- Site-wide alignment pass: shared edges, uniform box grids,
+  bottom-aligned card buttons, equal-width Who We Are tabs,
+  full-width FAQ boxes, uniform form field heights.
+- Logo replaced with Concept 1 V symbol + wordmark everywhere
+  (header, mobile navy header, footer, favicon); A highlighting
+  removed so V dominates; everything else unchanged.
+- Fixed mobile menu alignment regression from the alignment pass:
+  desktop pill rule scoped to desktop; mobile tabs restored as
+  uniform full-width rows.
+- What We Do buttons: one line of five smaller buttons on Home and
+  detail page, desktop and mobile; short button names on detail
+  page, full formal names retained in panel headings.

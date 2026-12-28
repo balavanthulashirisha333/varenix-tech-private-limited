@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Varenix Tech Private Limited — fulltime recruitment, contingent staffing, RPO, executive hiring and TA / workforce advisory. Connecting talent. Powering technology.">
 <link rel="canonical" href="https://varenixtech.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 56'%3E%3Cpath d='M32 2 L60 50 H47 L32 22 L17 50 H4 Z' fill='%23062544'/%3E%3Cpath d='M8 44 Q32 30 58 40 L54 48 Q32 39 12 50 Z' fill='%2300b8c4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 56'%3E%3Cdefs%3E%3ClinearGradient id='l' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2314509e'/%3E%3Cstop offset='1' stop-color='%23062544'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='1' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2300bfae'/%3E%3Cstop offset='1' stop-color='%23007a63'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z' fill='url(%23l)'/%3E%3Cpath d='M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z' fill='url(%23r)'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Varenix Tech Private Limited">
 <meta property="og:title" content="Varenix Tech Private Limited — Connecting Talent. Powering Technology.">
@@ -54,11 +54,12 @@ button,[role=button],select,summary{min-height:40px}
 /* Header */
 header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surface) 94%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);box-shadow:0 6px 24px rgba(6,37,68,.06)}
 .nav{display:flex;align-items:center;gap:16px;padding:8px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:40px}
-.brand svg{width:38px;height:33px;flex:none}
-.brand-name{font-weight:800;font-size:1.18rem;letter-spacing:.06em;color:var(--ink)}
-.brand-name span{color:var(--teal)}
-.brand-sub{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.52rem;font-weight:700;letter-spacing:.28em;color:var(--muted);margin-top:1px}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;min-height:40px}
+.brand svg{width:52px;height:38px;flex:none}
+.brand-name{font-weight:800;font-size:1.18rem;letter-spacing:.045em;color:var(--navy)}
+.brand-name .brand-x{background:linear-gradient(90deg,var(--navy) 52%,#009e8c 52%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;letter-spacing:0}
+.brand-sub{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.52rem;font-weight:700;letter-spacing:.26em;color:#40566c;margin-top:1px}
+.brand-sub::after{content:"";display:block;width:18px;height:2px;border-radius:2px;background:#00a08c;margin-top:4px}
 .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px;margin-left:auto;align-items:center;padding:4px;background:color-mix(in srgb,var(--surface-2) 78%,transparent);border:1px solid var(--line);border-radius:24px}
 .nav-links a{text-decoration:none;font-weight:600;font-size:.84rem;line-height:1.2;padding:7px 10px;border-radius:999px;color:var(--muted);white-space:nowrap;transition:background .18s,color .18s,box-shadow .18s}
 .nav-links a:hover{background:var(--surface);color:var(--navy);box-shadow:0 2px 10px rgba(6,37,68,.10)}
@@ -215,6 +216,11 @@ details p{color:var(--muted);margin:0 0 18px}
 footer{background:var(--navy);color:#c9dcea;padding:64px 0 34px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;margin-bottom:44px}
 footer .brand-name{color:#fff}
+footer .brand-name .brand-x{background-image:linear-gradient(90deg,#fff 52%,var(--teal-2) 52%)}
+footer .brand svg stop.vl1{stop-color:#4aa3df}
+footer .brand svg stop.vl2{stop-color:#1b6fb8}
+footer .brand svg stop.vr1{stop-color:#2ee6c8}
+footer .brand svg stop.vr2{stop-color:#00a08c}
 footer h4{color:#fff;font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;margin:0 0 16px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 footer ul a{text-decoration:none;padding:7px 0;display:inline-block;min-height:36px}
@@ -330,8 +336,8 @@ footer .foot-contact a{padding:3px 0;min-height:0}
   .eyebrow{font-size:.72rem;letter-spacing:.1em}
   .eyebrow::before{width:24px;flex:none}
   .nav{gap:8px;padding:8px 0}
-  .brand{gap:9px;min-width:0}
-  .brand svg{width:38px;height:33px}
+  .brand{gap:8px;min-width:0}
+  .brand svg{width:46px;height:34px}
   .brand-name{font-size:1.12rem}
   .brand-sub{font-size:.5rem;letter-spacing:.2em;white-space:nowrap}
   .nav-links{gap:2px;padding:4px;border-radius:18px}
@@ -418,7 +424,7 @@ img,video{max-width:100%}
 }
 @media(max-width:640px){
   .nav{gap:10px}
-  .brand svg{width:34px;height:30px}
+  .brand svg{width:44px;height:32px}
   .brand-name{font-size:1.08rem}
   .brand-sub{font-size:.48rem;letter-spacing:.18em;white-space:nowrap}
   .nav-links{left:16px;right:16px;width:auto}
@@ -642,10 +648,12 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
   header{background:linear-gradient(100deg,var(--navy),var(--navy-2) 62%,#073a52);border-bottom:2px solid var(--teal-2);box-shadow:0 10px 28px rgba(6,37,68,.28)}
   header.scrolled{box-shadow:0 14px 36px rgba(6,37,68,.38)}
   header .brand-name{color:#fff}
-  header .brand-name span{color:var(--teal-2)}
-  header .brand-sub{color:#9fc3d8}
-  header .brand svg stop{stop-color:#7fe3ea}
-  header .brand svg stop:last-child{stop-color:var(--teal-2)}
+  header .brand-name .brand-x{background-image:linear-gradient(90deg,#fff 52%,var(--teal-2) 52%)}
+  header .brand-sub{color:#c9dcea}
+  header .brand svg stop.vl1{stop-color:#4aa3df}
+  header .brand svg stop.vl2{stop-color:#1b6fb8}
+  header .brand svg stop.vr1{stop-color:#2ee6c8}
+  header .brand svg stop.vr2{stop-color:#00a08c}
   .menu-toggle{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.32)}
   .menu-toggle span{background:#fff}
   header.nav-open .menu-toggle{background:var(--teal);border-color:var(--teal)}
@@ -783,11 +791,14 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
 .detail-tabs .about-copy .about-tagline{color:var(--teal-2)}
 .detail-tabs .trust-bar{grid-column:1/-1;margin-top:0}
 .detail-tabs .trust-box{border:1px solid rgba(0,184,196,.4)}
+/* Who We Are detail page: white trust boxes on the navy section */
+#who .trust-box{background:#fff;color:var(--ink);border:1px solid rgba(0,184,196,.45);box-shadow:0 14px 34px rgba(0,0,0,.18)}
+#who .trust-box strong{color:var(--teal)}
+#who .trust-box span{color:var(--navy)}
 .detail-tabs .define-card,.detail-tabs .leader-card{color:var(--ink)}
 @media(max-width:980px) and (min-width:861px){.svc-tab-panel{padding:34px}}
 @media(max-width:720px){.svc-tab-panel{padding:26px 20px}}
-.ind-detail-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:40px 0 18px}
-.ind-detail-head h3{margin:0;font-size:1.25rem;color:var(--navy)}
+.ind-detail-head{display:flex;align-items:center;justify-content:flex-end;gap:20px;margin:28px 0 14px}
 .ind-detail-track{margin:0}
 .ind-detail-track .ind-detail{flex:0 0 min(560px,88vw);scroll-snap-align:start}
 .ind-detail-track .skill-grid{grid-template-columns:1fr 1fr}
@@ -812,6 +823,412 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
    provides most of the gap). */
 .home-about{padding-top:28px}
 @media(max-width:720px){.home-about{padding-top:8px}}
+
+/* Home-only refinement: smaller, neater buttons in every Home section
+   (hero, About, What We Do cards and panels, Industries arrows, Why
+   Varenix, Insights, dual CTA and the enquiry form). Scoped to #home so
+   the detailed pages keep their existing button sizes. The shorter
+   Home service names also let the What We Do cards sit lower. */
+#home .btn{min-height:42px;padding:9px 18px;font-size:.95rem}
+#home .read-btn{min-height:40px;padding:6px 0}
+#home .ind-btn{width:44px;height:44px;font-size:1.15rem}
+#home .home-services .svc-pills{gap:10px}
+#home .home-services .svc-pill{min-height:68px;padding:14px 18px;border-radius:16px;font-size:clamp(1rem,1.4vw,1.15rem)}
+#home .home-services .svc-pill:last-child:nth-child(odd){min-height:56px}
+#home .detail-tab-arrow{width:34px;height:34px;font-size:1.05rem}
+@media(max-width:980px){
+  #home .home-services .svc-pill{min-height:62px;padding:12px 16px;font-size:1rem}
+  #home .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+}
+@media(max-width:640px){
+  #home .btn{min-height:42px;padding:9px 16px;font-size:.94rem}
+  #home .home-services .svc-pills{gap:8px}
+  #home .home-services .svc-pill{min-height:58px;padding:10px 12px;font-size:.88rem}
+  #home .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
+  #home .detail-tab-arrow{width:28px;height:28px;font-size:1rem}
+}
+@media(max-width:380px){
+  #home .home-services .svc-pill{min-height:54px;font-size:.84rem}
+  #home .home-services .svc-pill:last-child:nth-child(odd){min-height:46px}
+}
+
+/* Who We Are detail only: the three tab buttons shrink to one row —
+   About Varenix left, What Defines Us centre, Our Leadership right —
+   instead of two cards over a full-width third. Scoped to #who so
+   Home and What We Do keep their existing card grids. */
+#who .home-services .svc-pills{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+#who .home-services .svc-pill{width:100%;max-width:320px;min-height:56px;padding:10px 16px;border-radius:14px;gap:10px;font-size:1rem}
+#who .home-services .svc-pill:nth-child(1){justify-self:start}
+#who .home-services .svc-pill:nth-child(2){justify-self:center}
+#who .home-services .svc-pill:nth-child(3){justify-self:end}
+#who .home-services .svc-pill:last-child:nth-child(odd){grid-column:auto;min-height:56px}
+#who .detail-tab-arrow{width:30px;height:30px;font-size:1rem}
+@media(max-width:980px){
+  #who .home-services .svc-pills{gap:10px}
+  #who .home-services .svc-pill{min-height:52px;padding:9px 12px;font-size:.92rem}
+  #who .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+  #who .detail-tab-arrow{width:28px;height:28px}
+}
+@media(max-width:640px){
+  #who .home-services .svc-pills{gap:6px}
+  #who .home-services .svc-pill{min-height:52px;padding:8px;border-radius:12px;gap:6px;font-size:.76rem;line-height:1.15}
+  #who .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+  #who .detail-tab-arrow{width:22px;height:22px;font-size:.9rem}
+}
+@media(max-width:380px){
+  #who .home-services .svc-pill{padding:7px 6px;gap:5px;font-size:.72rem}
+  #who .detail-tab-arrow{width:20px;height:20px;font-size:.85rem}
+}
+@media(max-width:340px){
+  #who .home-services .svc-pill{font-size:.68rem}
+}
+
+/* Who We Are detail — What Defines Us: dark navy purpose panel with
+   Vision, Mission and Core Values, as supplied. The tab panel itself
+   goes transparent so the purpose panel reads as one rounded box. */
+#who-panel-defines{padding:0;background:transparent;border:0}
+.purpose-panel{background:linear-gradient(180deg,#0b3357,#041e36 22%);border:1px solid rgba(0,184,196,.35);border-radius:24px;padding:44px 48px 38px;color:#fff;box-shadow:0 18px 44px rgba(0,0,0,.28)}
+.purpose-head{text-align:center;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.16)}
+.purpose-eyebrow{display:block;color:var(--teal-2);font-weight:700;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase}
+.purpose-head h2{margin:12px 0 10px;font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800}
+.purpose-head p{margin:0;color:#c9dcea;font-size:1.05rem}
+.purpose-section{padding:28px 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.purpose-section:last-child{border-bottom:0;padding-bottom:2px}
+.purpose-section h3{margin:0 0 10px;color:var(--teal-2);font-size:1.25rem}
+.purpose-section p{margin:0;color:#eef6fa;font-size:1.05rem}
+.values-grid{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 48px}
+.values-grid li{display:flex;align-items:center;gap:12px;font-weight:700}
+.values-grid svg{flex:none;width:22px;height:22px;color:var(--teal-2)}
+@media(max-width:720px){
+  .purpose-panel{padding:32px 22px 26px;border-radius:20px}
+  .purpose-head{padding-bottom:22px}
+  .purpose-section{padding:22px 0}
+  .values-grid{grid-template-columns:1fr;gap:14px}
+}
+/* Who We Are detail — Our Leadership: the two co-founder boxes line up
+   as equal-height, equal-width cards on desktop, and stack at the same
+   full width with the same padding on mobile. */
+#who-panel-leadership .leader-grid{align-items:stretch}
+#who-panel-leadership .leader-card{display:flex;flex-direction:column;height:100%;width:100%}
+#who-panel-leadership .leader-head{min-height:60px}
+#who-panel-leadership .leader-card p:last-child{margin-bottom:0}
+@media(max-width:860px){
+  #who-panel-leadership .leader-grid{grid-template-columns:1fr}
+  #who-panel-leadership .leader-card{height:auto}
+}
+@media(max-width:640px){
+  #who-panel-leadership .leader-card{padding:24px 22px;border-radius:20px}
+}
+
+/* ===== Unified small buttons everywhere (Home + every detail page) =====
+   One size system replaces the earlier Home-only sizes, so a button
+   looks the same wherever it appears: pill CTAs 40px tall, the
+   What We Do / Who We Are tab cards 52px, round slideshow arrows
+   40px, and text buttons (Read More, Explore This Industry) 36px.
+   Buttons size to their label instead of stretching full width on
+   phones. Layouts are unchanged: Home and What We Do keep the
+   two-column tab grid with the last card full width, and Who We Are
+   keeps its three tabs in one row, left, centre and right. */
+.btn,#home .btn{min-height:40px;padding:8px 16px;gap:7px;font-size:.9rem;line-height:1.25}
+.btn-primary{box-shadow:0 6px 16px rgba(0,125,143,.24)}
+.best-for .btn{width:auto}
+.hero-cta,.form-actions,.page-next .next-actions{gap:10px}
+.read-btn,#home .read-btn,.ind-link,.svc-view,.focus-link{min-height:36px;padding:5px 0;font-size:.92rem}
+.ind-btn,#home .ind-btn{width:40px;height:40px;font-size:1.05rem}
+.ind-controls{gap:8px}
+.home-services .svc-pills,#home .home-services .svc-pills,#who .home-services .svc-pills{gap:10px;margin-bottom:18px}
+.home-services .svc-pill,#home .home-services .svc-pill,#who .home-services .svc-pill{min-height:52px;padding:10px 16px;border-radius:14px;gap:10px;font-size:1rem;line-height:1.2}
+.home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd),#who .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+.detail-tab-arrow,#home .detail-tab-arrow,#who .detail-tab-arrow{width:28px;height:28px;font-size:1rem}
+.video-toggle{min-height:36px;padding:6px 12px;font-size:.85rem}
+.video-play-overlay{width:52px;height:52px;font-size:1.1rem}
+summary{min-height:40px;padding:10px 0}
+.focus-toggle{min-height:44px;padding:12px 16px}
+.other-grid a,.strip a{min-height:42px;padding:8px 14px}
+.hero-badge{padding:6px 11px;font-size:.78rem}
+@media(min-width:1121px){.nav-links a{padding:6px 9px;font-size:.8rem}}
+@media(max-width:1120px){
+  .menu-toggle{width:42px;height:42px;border-radius:12px}
+  .nav-links{padding:8px}
+  .nav-links a{min-height:44px;padding:9px 12px;font-size:.95rem}
+}
+@media(max-width:980px){
+  .home-services .svc-pill,#home .home-services .svc-pill,#who .home-services .svc-pill{min-height:48px;padding:9px 14px;font-size:.95rem}
+  .home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd),#who .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
+  .detail-tab-arrow,#home .detail-tab-arrow,#who .detail-tab-arrow{width:26px;height:26px}
+}
+@media(max-width:720px){
+  .ind-cta .btn{width:auto;justify-self:start}
+  .page-next{align-items:flex-start}
+  .page-next .next-actions{flex-direction:row;flex-wrap:wrap}
+  .page-next .btn{width:auto}
+}
+@media(max-width:640px){
+  .btn,#home .btn{padding:8px 14px;font-size:.88rem}
+  .hero-cta{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .hero-cta .btn,.dual .btn,.home-video-copy .btn{width:auto}
+  .form-actions .btn{flex:0 1 auto}
+  .home-services .svc-pills,#home .home-services .svc-pills{gap:8px;margin-bottom:16px}
+  .home-services .svc-pill,#home .home-services .svc-pill{min-height:52px;padding:8px 10px;border-radius:12px;gap:8px;font-size:.84rem;line-height:1.15}
+  .home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+  .detail-tab-arrow,#home .detail-tab-arrow{width:24px;height:24px;font-size:.95rem}
+  #who .home-services .svc-pills{gap:6px}
+  #who .home-services .svc-pill{min-height:48px;padding:7px 8px;gap:5px;font-size:.74rem}
+  #who .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
+  #who .detail-tab-arrow{width:20px;height:20px;font-size:.85rem}
+}
+@media(max-width:380px){
+  .btn,#home .btn{padding:8px 13px}
+  .home-services .svc-pill,#home .home-services .svc-pill{padding:8px 9px;font-size:.8rem}
+  #who .home-services .svc-pill{padding:6px;font-size:.7rem}
+  .menu-toggle{width:40px;height:40px}
+}
+@media(max-width:340px){
+  #who .home-services .svc-pill{font-size:.66rem}
+}
+
+/* ===== One alignment system for the complete site =====
+   Every box and button, on Home and on every detail page, now follows
+   the same rules so the whole site lines up the same way:
+   - one content width: header, sections and footer share the same
+     left and right edges;
+   - one gap (18px) between boxes in every grid and row;
+   - one box shape: 18px corners, 24px padding for cards, 32px for
+     large panels, equal height within each row (boxes stretch, and
+     their button/link sits at the bottom so buttons line up too);
+   - one button size: 40px pill CTAs, 52px tab cards, 40px round
+     arrows, 36px text links, all sized to their label and left
+     aligned the same way on phones instead of stretching.
+   Layouts and content are unchanged: Home/What We Do keep the
+   two-column tab grid with the last card full width, Who We Are
+   keeps its three tabs in one row (left, centre, right, now equal
+   width), and both Industries slideshows keep their uniform tile
+   size, gap and step so the seamless loop is untouched. */
+:root{--gap:18px;--box-radius:18px;--box-pad:24px;--panel-pad:32px}
+.wrap,header .wrap{width:min(1220px,calc(100% - 40px));margin-inline:auto}
+section{padding:72px 0}
+.sec-head{margin-bottom:36px}
+.sec-head h2,.sec-title{margin:12px 0}
+.ind-head{margin-bottom:36px;align-items:flex-end}
+.ind-detail-head{margin:32px 0 12px;align-items:center}
+.page-next{padding:28px 0 64px;align-items:center}
+.page-next p{margin:0}
+
+/* Buttons: one size everywhere */
+.btn,#home .btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:8px 16px;gap:7px;border-radius:999px;font-size:.9rem;font-weight:700;line-height:1.25;text-align:center;white-space:normal}
+.read-btn,#home .read-btn,.ind-link,.svc-view,.focus-link{display:inline-flex;align-items:center;min-height:36px;padding:5px 0;font-size:.92rem;font-weight:800;line-height:1.25;text-align:left}
+.ind-btn,#home .ind-btn{width:40px;height:40px;flex:none;display:grid;place-items:center;padding:0;border-radius:50%;font-size:1.05rem;line-height:1}
+.ind-controls{gap:8px;align-items:center}
+.hero-cta,.form-actions,.page-next .next-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.other-grid a,.strip a{min-height:44px;padding:9px 16px;border-radius:14px;align-items:center}
+.focus-toggle{min-height:48px;padding:12px 20px;align-items:center}
+summary{min-height:52px;padding:12px 0;align-items:center}
+.video-toggle{min-height:36px;padding:6px 12px}
+.hero-badge{padding:6px 11px}
+@media(min-width:1121px){
+  .nav-links{align-items:center;gap:2px;padding:4px}
+  .nav-links a{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:6px 10px;line-height:1.2}
+}
+.brand{align-items:center;min-height:40px}
+footer .brand svg{width:54px!important;height:40px!important;flex:none}
+
+/* Tab cards: equal width and height in every row */
+.home-services .svc-pills,#home .home-services .svc-pills,#who .home-services .svc-pills{gap:var(--gap);margin-bottom:var(--gap);align-items:stretch}
+.home-services .svc-pill,#home .home-services .svc-pill,#who .home-services .svc-pill{display:flex;align-items:center;justify-content:space-between;width:100%;height:100%;min-height:52px;padding:10px 16px;gap:10px;border-radius:14px;font-size:1rem;line-height:1.2;text-align:left}
+.home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd),#who .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+#who .home-services .svc-pill{max-width:none;justify-self:stretch}
+.detail-tab-arrow,#home .detail-tab-arrow,#who .detail-tab-arrow{width:28px;height:28px;flex:none;font-size:1rem}
+
+/* Boxes: one shape, one padding, equal height per row */
+.trust-bar,.cards,.dual,.leader-grid,.defines-grid,.cross-grid,.focus-grid,.focus-cards,.service-cards,.other-grid{gap:var(--gap);align-items:stretch}
+.trust-box,.card,.focus-card,.define-card,.leader-card,.cross-card,.service-card,.contact-person,.privacy-box,.best-for,.hero-card,.about-stat{border-radius:var(--box-radius);padding:var(--box-pad);height:100%}
+.card,.focus-card,.define-card,.leader-card,.cross-card,.service-card,.dual>div,.best-for,.trust-box{display:flex;flex-direction:column}
+.trust-bar{margin-top:36px}
+.trust-box strong{margin-bottom:8px}
+.trust-box span{line-height:1.4}
+.card .tag{display:inline-flex;align-items:center;align-self:flex-start;min-height:28px;padding:5px 11px}
+.card h3,.focus-card h3,.define-card h3,.cross-card h3,.service-card h3{margin:14px 0 8px}
+.focus-card h3,.define-card h3,.cross-card h3,.service-card h3{margin-top:0}
+.card p,.focus-card p,.define-card p,.cross-card p,.service-card p{margin:0}
+.card .more{margin-top:16px;padding-top:16px}
+.card .read-btn{margin-top:auto;padding-top:14px}
+.service-card .go,.focus-link{margin-top:auto;padding-top:12px}
+.cross-grid{margin-top:0}
+.cross-card:last-child:nth-child(3n+1){grid-column:2}
+.dual>div{border-radius:var(--box-radius);padding:var(--panel-pad)}
+.dual h3{margin:0 0 10px}
+.dual p{margin:0 0 20px}
+.dual .btn{margin-top:auto;align-self:flex-start}
+.best-for{align-self:stretch}
+.best-for small{display:block;margin-bottom:8px}
+.best-for p{margin:0 0 18px}
+.best-for .btn{width:auto;margin-top:auto;align-self:flex-start}
+.leader-grid{margin-top:0}
+.svc-tab-panel .sec-head{margin-bottom:24px}
+.leader-head{align-items:center;min-height:60px;margin-bottom:16px}
+.contact-people{gap:12px}
+.contact-person{height:auto}
+.privacy-box{margin:0 0 24px}
+.faq{max-width:none;display:grid;gap:12px}
+details{border-radius:var(--box-radius);padding:0 var(--box-pad);margin:0}
+details p{margin:0;padding-bottom:20px}
+.hero-card{left:24px;bottom:24px;padding:20px 22px;height:auto}
+.about-stat{height:auto;padding:14px 18px}
+
+/* Large panels: one padding, one corner radius */
+.svc-panel,.svc-tab-panel,.purpose-panel,.ind-cta,form{border-radius:24px;padding:var(--panel-pad)}
+#who-panel-defines{padding:0}
+.svc-panel,.service-detail{gap:36px;align-items:stretch}
+.ind-cta{gap:32px;align-items:center}
+.ind-cta .btn{justify-self:end}
+.purpose-section{padding:24px 0}
+.values-grid{gap:16px 48px}
+.values-grid li{align-items:center;min-height:28px}
+.checks{gap:16px 28px;align-items:start}
+.checks li,.svc-checks li,.service-detail li{line-height:1.45}
+.svc-checks,.service-detail ul{gap:12px}
+
+/* Industries tiles and slides: uniform size, aligned insides */
+.ind-track{gap:var(--gap);padding:4px 4px 20px;align-items:stretch}
+.ind-tile,.ind-detail{border-radius:var(--box-radius);height:auto}
+.ind-tile-body,.ind-detail-body{padding:var(--box-pad);display:flex;flex-direction:column;gap:12px;flex:1}
+.ind-tile h3,.ind-detail h2{margin:0}
+.ind-tile p,.ind-detail p{margin:0}
+.ind-detail h3{margin:4px 0 0}
+.skill-chips{gap:8px;margin:0}
+.skill-chips li,.skill-grid li{display:flex;align-items:center;min-height:38px;border-radius:12px;padding:8px 12px;line-height:1.3}
+.skill-grid{gap:8px;margin:0}
+.skill-grid li{padding-left:36px}
+.ind-link{margin-top:auto;padding-top:10px}
+.ind-progress{margin-top:4px;align-items:center}
+
+/* Steps, forms and footer rows line up the same way */
+.steps{align-items:stretch}
+.step{padding:28px 18px 0}
+.step::before{left:18px}
+.step h3{margin:8px 0}
+.form-grid{gap:var(--gap)}
+.field{gap:6px;align-content:start}
+label{line-height:1.3}
+input,select{height:46px;min-height:46px;padding:10px 14px;border-radius:12px}
+textarea{min-height:104px;padding:12px 14px;border-radius:12px}
+.form-actions{margin-top:20px}
+.contact-list{gap:12px;margin:24px 0}
+.contact-details{gap:2px}
+.contact-details a{padding:3px 0;line-height:1.45}
+.foot-grid{gap:36px;align-items:start;margin-bottom:36px}
+footer h4{margin:0 0 14px}
+footer ul{gap:2px}
+footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;align-items:center;min-height:34px;padding:4px 0;line-height:1.4}
+.foot-base{align-items:center;gap:10px 28px;padding-top:22px}
+.hero-media .main-img,.about-grid img,.why-grid img,.home-video-frame,.contact-img{border-radius:24px}
+.contact-img{height:240px}
+.about-grid,.why-grid,.hero-grid,.home-video-grid{gap:48px;align-items:center}
+.contact-grid{gap:44px;align-items:start}
+.detail-tabs .about-grid{row-gap:36px}
+
+@media(max-width:1120px){
+  /* Mobile menu: every tab is a full-width row, label left, chevron right */
+  .nav-links{align-items:stretch;gap:2px;padding:8px}
+  .nav-links a{display:flex;width:100%;align-items:center;min-height:44px;padding:9px 12px;justify-content:space-between;text-align:left}
+  .menu-toggle{width:42px;height:42px;border-radius:12px;flex:none}
+}
+@media(max-width:980px){
+  section{padding:60px 0}
+  .sec-head{margin-bottom:30px}
+  .home-services .svc-pill,#home .home-services .svc-pill,#who .home-services .svc-pill{min-height:48px;padding:9px 14px;font-size:.95rem}
+  .home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd),#who .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
+  .detail-tab-arrow,#home .detail-tab-arrow,#who .detail-tab-arrow{width:26px;height:26px}
+  .cross-card:last-child:nth-child(3n+1){grid-column:1/-1}
+  .svc-panel,.service-detail{gap:28px}
+  .ind-cta{grid-template-columns:1fr}
+  .ind-cta .btn{justify-self:start}
+  .about-grid,.why-grid,.hero-grid,.home-video-grid,.contact-grid{gap:36px}
+}
+@media(max-width:720px){
+  .trust-bar{grid-template-columns:1fr}
+  .ind-head{flex-direction:row;align-items:flex-end;gap:16px}
+  .page-next{align-items:flex-start}
+  .page-next .btn,.ind-cta .btn{width:auto}
+  .cross-card:last-child:nth-child(3n+1){grid-column:auto}
+}
+@media(max-width:640px){
+  :root{--gap:14px;--box-pad:20px;--panel-pad:22px}
+  .wrap,header .wrap{width:calc(100% - 32px)}
+  section{padding:48px 0}
+  .sec-head{margin-bottom:26px}
+  .btn,#home .btn{padding:8px 14px;font-size:.88rem}
+  .hero-cta{flex-direction:row;flex-wrap:wrap;align-items:center}
+  .hero-cta .btn,.dual .btn,.home-video-copy .btn{width:auto}
+  .form-actions .btn{flex:0 1 auto}
+  .home-services .svc-pills,#home .home-services .svc-pills{margin-bottom:14px}
+  .home-services .svc-pill,#home .home-services .svc-pill{min-height:52px;padding:8px 10px;border-radius:12px;gap:8px;font-size:.84rem;line-height:1.15}
+  .home-services .svc-pill:last-child:nth-child(odd),#home .home-services .svc-pill:last-child:nth-child(odd){min-height:52px}
+  .detail-tab-arrow,#home .detail-tab-arrow{width:24px;height:24px;font-size:.95rem}
+  #who .home-services .svc-pills{gap:8px;margin-bottom:14px}
+  #who .home-services .svc-pill{min-height:48px;padding:7px 8px;gap:5px;font-size:.74rem}
+  #who .home-services .svc-pill:last-child:nth-child(odd){min-height:48px}
+  #who .detail-tab-arrow{width:20px;height:20px;font-size:.85rem}
+  .dual>div{padding:24px 20px}
+  .svc-panel,.svc-tab-panel,.purpose-panel,.ind-cta,form{padding:22px 18px;border-radius:20px}
+  #who-panel-defines{padding:0}
+  .hero-card{position:static;max-width:none;margin-top:14px;padding:18px 20px}
+  .hero-media .main-img,.about-grid img,.why-grid img,.contact-img{border-radius:20px}
+  .step{padding:24px 0 4px 28px}
+  .step::before{left:0}
+  .checks{gap:14px}
+  .values-grid{gap:14px}
+  .foot-grid{gap:28px}
+  .page-next{padding-bottom:48px}
+}
+@media(max-width:380px){
+  .btn,#home .btn{padding:8px 13px}
+  .home-services .svc-pill,#home .home-services .svc-pill{padding:8px 9px;font-size:.8rem}
+  #who .home-services .svc-pill{padding:6px;font-size:.7rem}
+  .menu-toggle{width:40px;height:40px}
+}
+@media(max-width:340px){
+  #who .home-services .svc-pill{font-size:.66rem}
+}
+
+/* ===== What We Do buttons: all five in one line, smaller =====
+   Home and the What We Do detail page only (Who We Are keeps its
+   three-tab row). The five service buttons now sit in a single row
+   instead of three (2 + 2 + 1), at a smaller size: 44px tall on
+   desktop, tighter padding and type, a smaller arrow circle. The
+   detail-page buttons carry the same short names as Home so the row
+   fits; each panel heading still shows the full formal name. On
+   phones the arrow circle is dropped and the columns are weighted
+   by label length (RPO needs far less room than Fulltime
+   Recruitment), so all five stay in one line with readable labels
+   wrapping to at most two short lines inside each button. */
+#home .home-services .svc-pills,#services .home-services .svc-pills{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+#home .home-services .svc-pill,#services .home-services .svc-pill{min-height:44px;padding:8px 12px;border-radius:12px;gap:8px;font-size:.92rem;line-height:1.18}
+#home .home-services .svc-pill:last-child:nth-child(odd),#services .home-services .svc-pill:last-child:nth-child(odd){grid-column:auto;min-height:44px}
+#home .home-services .detail-tab-arrow,#services .home-services .detail-tab-arrow{width:22px;height:22px;font-size:.85rem}
+@media(max-width:980px){
+  #home .home-services .svc-pills,#services .home-services .svc-pills{gap:8px}
+  #home .home-services .svc-pill,#services .home-services .svc-pill{min-height:42px;padding:7px 10px;font-size:.84rem}
+  #home .home-services .svc-pill:last-child:nth-child(odd),#services .home-services .svc-pill:last-child:nth-child(odd){min-height:42px}
+  #home .home-services .detail-tab-arrow,#services .home-services .detail-tab-arrow{width:20px;height:20px;font-size:.8rem}
+}
+@media(max-width:720px){
+  #home .home-services .svc-pill,#services .home-services .svc-pill{justify-content:center;text-align:center;padding:7px 6px;font-size:.8rem}
+  #home .home-services .detail-tab-arrow,#services .home-services .detail-tab-arrow{display:none}
+  #home .home-services .detail-tab-label,#services .home-services .detail-tab-label{hyphens:auto}
+}
+@media(max-width:640px){
+  #home .home-services .svc-pills,#services .home-services .svc-pills{grid-template-columns:1.35fr 1.08fr .55fr 1.12fr 1.28fr;gap:6px;margin-bottom:14px}
+  #home .home-services .svc-pill,#services .home-services .svc-pill{min-height:46px;padding:6px 4px;border-radius:11px;font-size:.74rem;line-height:1.15}
+  #home .home-services .svc-pill:last-child:nth-child(odd),#services .home-services .svc-pill:last-child:nth-child(odd){min-height:46px}
+}
+@media(max-width:380px){
+  #home .home-services .svc-pills,#services .home-services .svc-pills{gap:5px}
+  #home .home-services .svc-pill,#services .home-services .svc-pill{padding:6px 3px;font-size:.7rem}
+}
+@media(max-width:340px){
+  #home .home-services .svc-pill,#services .home-services .svc-pill{font-size:.66rem;letter-spacing:-.01em}
+}
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
@@ -838,8 +1255,8 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-      <svg viewBox="0 0 64 52" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#062544"/><stop offset=".55" stop-color="#0077a8"/><stop offset="1" stop-color="#00b8c4"/></linearGradient></defs><path d="M32 2 L60 50 H47 L32 22 L17 50 H4 Z" fill="url(#lg)"/><path d="M8 44 Q32 30 58 40 L54 48 Q32 39 12 50 Z" fill="#00b8c4" opacity=".9"/><circle cx="32" cy="40" r="4.5" fill="#062544"/></svg>
-      <span><span class="brand-name">V<span>A</span>RENIX</span><span class="brand-sub">TECH PRIVATE LIMITED</span></span>
+      <svg viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgL" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgR" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgL)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgR)"/></svg>
+      <span><span class="brand-name">VΛRENI<span class="brand-x">X</span></span><span class="brand-sub">TECH PRIVATE LIMITED</span></span>
     </a>
     <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="navLinks" aria-label="Main">
@@ -867,7 +1284,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
         <p class="lede">Varenix Tech Private Limited helps organisations build high-performing teams — through fulltime recruitment, contingent staffing, RPO, executive hiring and TA / workforce advisory.</p>
         <div class="hero-cta">
           <a class="btn btn-navy" href="#contact">Talk to Our Team →</a>
-          <a class="btn btn-ghost" href="#services">Explore Our Services</a>
         </div>
       </div>
       <div class="hero-media">
@@ -896,8 +1312,8 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
       </div>
       <div class="trust-bar" aria-label="Varenix at a Glance">
         <div class="trust-box"><strong>40+</strong><span>Years of Collective Industry Experience</span></div>
-        <div class="trust-box"><strong>12</strong><span>Industries We Serve</span></div>
-        <div class="trust-box"><strong>5</strong><span>Hiring Models, From Fulltime to Advisory</span></div>
+        <div class="trust-box"><strong>150,000+</strong><span>Candidate Network</span></div>
+        <div class="trust-box"><strong>PAN India</strong><span>Deployment Across Sectors</span></div>
       </div>
     </div>
   </section>
@@ -910,15 +1326,15 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
         <p>Five ways to work with Varenix. Choose a service to see what it covers and when it fits best.</p>
       </div>
       <div class="svc-pills" role="group" aria-label="Choose a Service">
-        <button class="svc-pill active" type="button" aria-pressed="true" aria-controls="home-svc-permanent" data-svc="permanent"><span class="detail-tab-label">Fulltime (Permanent) Recruitment</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-contract" data-svc="contract"><span class="detail-tab-label">Contingent (Contract) Staffing</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-rpo" data-svc="rpo"><span class="detail-tab-label">RPO (Recruitment Process Outsourcing)</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-executive" data-svc="executive"><span class="detail-tab-label">Executive (Leadership) Hiring</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-advisory" data-svc="advisory"><span class="detail-tab-label">TA / Workforce Advisory</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill active" type="button" aria-pressed="true" aria-controls="home-svc-permanent" data-svc="permanent"><span class="detail-tab-label">Fulltime Recruitment</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-contract" data-svc="contract"><span class="detail-tab-label">Contract Staffing</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-rpo" data-svc="rpo"><span class="detail-tab-label">RPO</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-executive" data-svc="executive"><span class="detail-tab-label">Executive Search</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" aria-pressed="false" aria-controls="home-svc-advisory" data-svc="advisory"><span class="detail-tab-label">Workforce Advisory</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
       </div>
       <div class="svc-panel" id="home-svc-permanent">
         <div>
-          <h3>Fulltime (Permanent) Recruitment</h3>
+          <h3>Fulltime Recruitment</h3>
           <p>Find people who will grow with your organisation. We manage the search end to end — from defining the role to a confident offer — so your team only meets candidates worth meeting.</p>
           <ul class="svc-checks">
             <li>Role definition and market mapping</li>
@@ -926,7 +1342,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
             <li>Structured screening and shortlists</li>
             <li>Interview coordination and offer support</li>
           </ul>
-          <a class="svc-view" href="#permanent">Open Fulltime (Permanent) Recruitment Under What We Do →</a>
         </div>
         <div class="best-for">
           <small>Best For</small>
@@ -936,7 +1351,7 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
       </div>
       <div class="svc-panel" id="home-svc-contract" hidden>
         <div>
-          <h3>Contingent (Contract) Staffing</h3>
+          <h3>Contract Staffing</h3>
           <p>Add skilled professionals exactly when a project needs them. Contract staffing gives you pace and flexibility without permanent headcount commitments.</p>
           <ul class="svc-checks">
             <li>Rapid access to vetted contract talent</li>
@@ -944,17 +1359,16 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
             <li>Contract-to-permanent pathways</li>
             <li>Ongoing support throughout the assignment</li>
           </ul>
-          <a class="svc-view" href="#contract">Open Contingent (Contract) Staffing Under What We Do →</a>
         </div>
         <div class="best-for">
           <small>Best For</small>
           <p>Project delivery, peak demand, scarce skills, and covering gaps while permanent hiring runs.</p>
-          <a class="btn btn-primary" href="#contact" data-service-cta="Contingent (Contract) Staffing">Discuss Contingent Staffing</a>
+          <a class="btn btn-primary" href="#contact" data-service-cta="Contingent (Contract) Staffing">Discuss Contract Staffing</a>
         </div>
       </div>
       <div class="svc-panel" id="home-svc-rpo" hidden>
         <div>
-          <h3>RPO (Recruitment Process Outsourcing)</h3>
+          <h3>RPO</h3>
           <p>A dedicated recruitment engine inside your hiring process. We bring sourcing reach and screening discipline while working to your standards and employer brand.</p>
           <ul class="svc-checks">
             <li>Embedded recruiters aligned to your team</li>
@@ -962,7 +1376,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
             <li>Scalable support for high-volume or niche hiring</li>
             <li>Reporting on quality, speed and candidate experience</li>
           </ul>
-          <a class="svc-view" href="#rpo">Open RPO Under What We Do →</a>
         </div>
         <div class="best-for">
           <small>Best For</small>
@@ -972,7 +1385,7 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
       </div>
       <div class="svc-panel" id="home-svc-executive" hidden>
         <div>
-          <h3>Executive (Leadership) Hiring</h3>
+          <h3>Executive Search</h3>
           <p>Confidential search for senior and leadership roles where judgement, track record and cultural fit matter as much as technical depth.</p>
           <ul class="svc-checks">
             <li>Leadership role definition and success profile</li>
@@ -980,17 +1393,16 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
             <li>Structured assessment and reference insight</li>
             <li>Offer negotiation and onboarding support</li>
           </ul>
-          <a class="svc-view" href="#executive">Open Executive (Leadership) Hiring Under What We Do →</a>
         </div>
         <div class="best-for">
           <small>Best For</small>
           <p>Directors, practice heads, engineering leaders and other roles that shape teams and strategy.</p>
-          <a class="btn btn-primary" href="#contact" data-service-cta="Executive (Leadership) Hiring">Discuss Executive Hiring</a>
+          <a class="btn btn-primary" href="#contact" data-service-cta="Executive (Leadership) Hiring">Discuss Executive Search</a>
         </div>
       </div>
       <div class="svc-panel" id="home-svc-advisory" hidden>
         <div>
-          <h3>TA / Workforce Advisory</h3>
+          <h3>Workforce Advisory</h3>
           <p>Practical advice on talent acquisition and workforce planning — from hiring models and market insight to building a recruitment process that scales.</p>
           <ul class="svc-checks">
             <li>Workforce and hiring-model planning</li>
@@ -998,12 +1410,11 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
             <li>Recruitment process design and improvement</li>
             <li>Employer-brand and candidate-experience guidance</li>
           </ul>
-          <a class="svc-view" href="#advisory">Open TA / Workforce Advisory Under What We Do →</a>
         </div>
         <div class="best-for">
           <small>Best For</small>
           <p>Teams planning growth, entering new markets, or fixing a hiring process that cannot keep up.</p>
-          <a class="btn btn-primary" href="#contact" data-service-cta="TA / Workforce Advisory">Discuss TA / Workforce Advisory</a>
+          <a class="btn btn-primary" href="#contact" data-service-cta="TA / Workforce Advisory">Discuss Workforce Advisory</a>
         </div>
       </div>
     </div>
@@ -1163,12 +1574,12 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
         <h2 class="sec-title">Innovative Hiring. Lasting Impact.</h2>
         <p style="color:var(--muted);font-size:1.05rem">We measure success by what happens after the start date: people who stay, perform and grow with your organisation.</p>
         <ul class="checks">
-          <li>Permanent — Fulltime (Permanent) Recruitment</li>
-          <li>Contract — Contingent (Contract) Staffing</li>
-          <li>Contract to Hire — prove the fit, then convert</li>
-          <li>RPO — Recruitment Process Outsourcing</li>
-          <li>Executive (Leadership) Hiring</li>
-          <li>TA / Workforce Advisory</li>
+          <li>Flexible models — permanent, contract or RPO</li>
+          <li>Scale teams up or down as projects demand</li>
+          <li>End-to-end support, from sourcing to onboarding</li>
+          <li>A candidate experience that protects your brand</li>
+          <li>Honest market insight on skills and availability</li>
+          <li>Long-term partnerships, not one-off placements</li>
         </ul>
         <a class="btn btn-primary" href="#contact">Request a Hiring Consultation</a>
       </div>
@@ -1195,6 +1606,20 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
           <h3>Contract or Permanent? Choosing the Right Mix</h3>
           <p>The strongest teams blend both: permanent staff for continuity and culture, contractors for pace, projects and scarce skills.</p>
           <div class="more"><p>Map each role to its horizon. If the need is enduring and central to your product, hire permanently. If it is tied to a deadline, a migration or a spike in demand, contract staffing keeps you flexible — and can become a path to a permanent offer once the fit is proven.</p></div>
+          <button class="read-btn" aria-expanded="false">Read More →</button>
+        </article>
+        <article class="card">
+          <span class="tag">GCCs</span>
+          <h3>Building GCC Teams That Scale in India</h3>
+          <p>Global Capability Centres succeed on the strength of their first teams. The right hiring plan brings leadership, core engineering and support functions together in the right order.</p>
+          <div class="more"><p>Start with the roles that set direction and standards, then build delivery teams around them in planned waves. A PAN India candidate network, honest insight on skills and availability, and one partner across fulltime, contract and RPO hiring keep a new GCC growing without losing quality or pace.</p></div>
+          <button class="read-btn" aria-expanded="false">Read More →</button>
+        </article>
+        <article class="card">
+          <span class="tag">Contingent Staffing</span>
+          <h3>Contingent Staffing Without Losing Momentum</h3>
+          <p>Projects rarely wait for permanent headcount. Contingent staffing adds vetted professionals exactly when delivery needs them, for as long as the work demands.</p>
+          <div class="more"><p>The key is treating contingent hires with the same care as permanent ones: clear role definition, structured screening and support throughout the assignment. Done well, contingent staffing covers peaks and scarce skills today — and can become a contract-to-hire path when a longer-term fit emerges.</p></div>
           <button class="read-btn" aria-expanded="false">Read More →</button>
         </article>
       </div>
@@ -1327,15 +1752,31 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
       </div>
       </div>
       <div class="svc-tab-panel" id="who-panel-defines" role="tabpanel" aria-labelledby="who-tab-defines" hidden>
-      <div class="sec-head">
-        <span class="eyebrow">Who We Are</span>
-        <h2>What Defines Us</h2>
-        <p>Built on Experience – Driven by Talent – Focused on Future.</p>
-      </div>
-      <div class="defines-grid">
-        <div class="define-card"><h3>Built on Experience</h3><p>A team of seasoned professionals with a collective industry experience of over 40 years in connecting businesses with exceptional technology talent across different industries.</p></div>
-        <div class="define-card"><h3>Driven by Talent</h3><p>We believe the right talent doesn&rsquo;t just fill a position – it creates possibilities for growth, for organisations and for professionals alike.</p></div>
-        <div class="define-card"><h3>Focused on Future</h3><p>A fresh, agile and forward-thinking approach to recruitment and staffing solutions that align with our clients&rsquo; business objectives.</p></div>
+      <div class="purpose-panel">
+        <div class="purpose-head">
+          <span class="purpose-eyebrow">What Defines Us</span>
+          <h2>Our Purpose. Our Commitment. Our Values.</h2>
+          <p>Building meaningful connections between businesses and technology talent.</p>
+        </div>
+        <div class="purpose-section">
+          <h3>Our Vision</h3>
+          <p>To become a trusted and preferred partner in technology staffing and recruitment, connecting exceptional talent with meaningful opportunities.</p>
+        </div>
+        <div class="purpose-section">
+          <h3>Our Mission</h3>
+          <p>To empower organisations with the right technology talent through responsive recruitment, flexible staffing solutions and lasting partnerships.</p>
+        </div>
+        <div class="purpose-section">
+          <h3>Our Core Values</h3>
+          <ul class="values-grid">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.1-7 10-4-1.9-7-5.4-7-10V6z"/><path d="m9 11.5 2 2 4-4"/></svg><span>Integrity &amp; Trust</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-5 6-5s6 1.7 6 5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16.5 15.2c2.6.3 4.5 2 4.5 4.8"/></svg><span>People First</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>Excellence in Delivery</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 1 3.6 10.8c-.7.6-1.1 1.2-1.1 2.2h-5c0-1-.4-1.6-1.1-2.2A6 6 0 0 1 12 3z"/></svg><span>Innovation &amp; Agility</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg><span>Partnership &amp; Collaboration</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Continuous Learning &amp; Growth</span></li>
+          </ul>
+        </div>
       </div>
       </div>
       <div class="svc-tab-panel" id="who-panel-leadership" role="tabpanel" aria-labelledby="who-tab-leadership" hidden>
@@ -1377,11 +1818,11 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
         <h2>Staffing and Recruitment, Tailored to Your Goals.</h2>
       </div>
       <div class="svc-pills" id="serviceTabs" role="tablist" aria-label="Our Services">
-        <button class="svc-pill active" type="button" role="tab" id="svc-tab-permanent" aria-selected="true" aria-controls="svc-panel-permanent" data-service-tab="permanent"><span class="detail-tab-label">Fulltime (Permanent) Recruitment</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" role="tab" id="svc-tab-contract" aria-selected="false" aria-controls="svc-panel-contract" data-service-tab="contract" tabindex="-1"><span class="detail-tab-label">Contingent (Contract) Staffing</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" role="tab" id="svc-tab-rpo" aria-selected="false" aria-controls="svc-panel-rpo" data-service-tab="rpo" tabindex="-1"><span class="detail-tab-label">RPO (Recruitment Process Outsourcing)</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" role="tab" id="svc-tab-executive" aria-selected="false" aria-controls="svc-panel-executive" data-service-tab="executive" tabindex="-1"><span class="detail-tab-label">Executive (Leadership) Hiring</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
-        <button class="svc-pill" type="button" role="tab" id="svc-tab-advisory" aria-selected="false" aria-controls="svc-panel-advisory" data-service-tab="advisory" tabindex="-1"><span class="detail-tab-label">TA / Workforce Advisory</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill active" type="button" role="tab" id="svc-tab-permanent" aria-selected="true" aria-controls="svc-panel-permanent" data-service-tab="permanent"><span class="detail-tab-label">Fulltime Recruitment</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" role="tab" id="svc-tab-contract" aria-selected="false" aria-controls="svc-panel-contract" data-service-tab="contract" tabindex="-1"><span class="detail-tab-label">Contract Staffing</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" role="tab" id="svc-tab-rpo" aria-selected="false" aria-controls="svc-panel-rpo" data-service-tab="rpo" tabindex="-1"><span class="detail-tab-label">RPO</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" role="tab" id="svc-tab-executive" aria-selected="false" aria-controls="svc-panel-executive" data-service-tab="executive" tabindex="-1"><span class="detail-tab-label">Executive Search</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
+        <button class="svc-pill" type="button" role="tab" id="svc-tab-advisory" aria-selected="false" aria-controls="svc-panel-advisory" data-service-tab="advisory" tabindex="-1"><span class="detail-tab-label">Workforce Advisory</span><span class="detail-tab-arrow" aria-hidden="true">→</span></button>
       </div>
       <div class="svc-tab-panel" id="svc-panel-permanent" role="tabpanel" aria-labelledby="svc-tab-permanent">
         <div class="service-detail">
@@ -1504,7 +1945,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
         <p>From semiconductor engineering and embedded systems to enterprise technology, digital transformation and emerging technologies, we aim to deliver talent solutions aligned with the demands of each industry.</p>
       </div>
       <div class="ind-detail-head">
-        <h3>Each Industry, in Detail</h3>
         <div class="ind-controls">
           <button class="ind-btn" id="indDetailPrev" type="button" aria-label="Previous Industries in Detail">←</button>
           <button class="ind-btn" id="indDetailNext" type="button" aria-label="Next Industries in Detail">→</button>
@@ -1712,6 +2152,20 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
           <div class="more"><p>Map each role to its horizon. If the need is enduring and central to your product, hire permanently. If it is tied to a deadline, a migration or a spike in demand, contract staffing keeps you flexible — and can become a path to a permanent offer once the fit is proven.</p></div>
           <button class="read-btn" aria-expanded="false">Read More →</button>
         </article>
+        <article class="card">
+          <span class="tag">GCCs</span>
+          <h3>Building GCC Teams That Scale in India</h3>
+          <p>Global Capability Centres succeed on the strength of their first teams. The right hiring plan brings leadership, core engineering and support functions together in the right order.</p>
+          <div class="more"><p>Start with the roles that set direction and standards, then build delivery teams around them in planned waves. A PAN India candidate network, honest insight on skills and availability, and one partner across fulltime, contract and RPO hiring keep a new GCC growing without losing quality or pace.</p></div>
+          <button class="read-btn" aria-expanded="false">Read More →</button>
+        </article>
+        <article class="card">
+          <span class="tag">Contingent Staffing</span>
+          <h3>Contingent Staffing Without Losing Momentum</h3>
+          <p>Projects rarely wait for permanent headcount. Contingent staffing adds vetted professionals exactly when delivery needs them, for as long as the work demands.</p>
+          <div class="more"><p>The key is treating contingent hires with the same care as permanent ones: clear role definition, structured screening and support throughout the assignment. Done well, contingent staffing covers peaks and scarce skills today — and can become a contract-to-hire path when a longer-term fit emerges.</p></div>
+          <button class="read-btn" aria-expanded="false">Read More →</button>
+        </article>
       </div>
     </div>
   </section>
@@ -1874,8 +2328,8 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
     <div class="foot-grid">
       <div>
         <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-          <svg viewBox="0 0 64 52" aria-hidden="true" style="width:46px;height:40px"><path d="M32 2 L60 50 H47 L32 22 L17 50 H4 Z" fill="#00b8c4"/><path d="M8 44 Q32 30 58 40 L54 48 Q32 39 12 50 Z" fill="#ffffff" opacity=".85"/><circle cx="32" cy="40" r="4.5" fill="#062544"/></svg>
-          <span><span class="brand-name">V<span>A</span>RENIX</span><span class="brand-sub" style="color:#8fb2c9">TECH PRIVATE LIMITED</span></span>
+          <svg viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgLf" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgRf" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgLf)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgRf)"/></svg>
+          <span><span class="brand-name">VΛRENI<span class="brand-x">X</span></span><span class="brand-sub" style="color:#8fb2c9">TECH PRIVATE LIMITED</span></span>
         </a>
         <p style="max-width:22rem">People. Technology. Progress.<br><span class="tagline">Technology. Talent. Together.</span></p>
       </div>
