@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light">
 <meta name="description" content="Varenix Tech Private Limited — fulltime recruitment, contingent staffing, RPO, executive hiring and TA / workforce advisory. Connecting talent. Powering technology.">
 <link rel="canonical" href="https://varenixtech.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 56'%3E%3Cdefs%3E%3ClinearGradient id='l' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2314509e'/%3E%3Cstop offset='1' stop-color='%23062544'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='1' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2300bfae'/%3E%3Cstop offset='1' stop-color='%23007a63'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z' fill='url(%23l)'/%3E%3Cpath d='M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z' fill='url(%23r)'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 62'%3E%3Cdefs%3E%3ClinearGradient id='l' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234aa3df'/%3E%3Cstop offset='1' stop-color='%2314509e'/%3E%3C/linearGradient%3E%3ClinearGradient id='r' x1='1' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%2300e8f2'/%3E%3Cstop offset='1' stop-color='%230098cf'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg transform='translate(4.5 3.5) scale(0.905 0.885)'%3E%3Cpath d='M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z' fill='url(%23l)'/%3E%3Cpath d='M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z' fill='url(%23r)'/%3E%3C/g%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Varenix Tech Private Limited">
 <meta property="og:title" content="Varenix Tech Private Limited — Connecting Talent. Powering Technology.">
@@ -215,10 +215,6 @@ details p{color:var(--muted);margin:0 0 18px}
 footer{background:var(--navy);color:#c9dcea;padding:64px 0 34px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;margin-bottom:44px}
 footer .brand-name{color:#fff}
-footer .brand svg stop.vl1{stop-color:#4aa3df}
-footer .brand svg stop.vl2{stop-color:#1b6fb8}
-footer .brand svg stop.vr1{stop-color:#2ee6c8}
-footer .brand svg stop.vr2{stop-color:#00a08c}
 footer h4{color:#fff;font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;margin:0 0 16px}
 footer ul{list-style:none;padding:0;margin:0;display:grid;gap:4px}
 footer ul a{text-decoration:none;padding:7px 0;display:inline-block;min-height:36px}
@@ -637,10 +633,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
   header.scrolled{box-shadow:0 14px 36px rgba(6,37,68,.38)}
   header .brand-name{color:#fff}
   header .brand-sub{color:#c9dcea}
-  header .brand svg stop.vl1{stop-color:#4aa3df}
-  header .brand svg stop.vl2{stop-color:#1b6fb8}
-  header .brand svg stop.vr1{stop-color:#2ee6c8}
-  header .brand svg stop.vr2{stop-color:#00a08c}
   .menu-toggle{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.32)}
   .menu-toggle span{background:#fff}
   header.nav-open .menu-toggle{background:var(--teal);border-color:var(--teal)}
@@ -716,12 +708,14 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
    their parent page, What We Do, and Who We Are uses the same tab
    structure for About Varenix / What Defines Us / Our Leadership:
    clicking a tab shows that tab's content in place. The Home What We Do
-   section uses the exact same cards, so all three look uniform: on the
-   dark navy section (.home-services) the tabs are compact rounded-
-   rectangle outline cards in a two-column grid — bold white label on
-   the left, a thin outlined circle with a teal right-arrow on the
-   right, the odd last card spanning the full width — with the selected
-   card filled teal, and the translucent panel below them. Heights are
+   section uses the exact same cards, so all three look uniform: the
+   tabs are compact rounded-rectangle outline cards in a two-column
+   grid — bold label on the left, a thin outlined circle with a teal
+   right-arrow on the right, the odd last card spanning the full
+   width — with the selected card filled teal, and the tab panel below
+   them. Home keeps these on its dark navy section; the two detail
+   pages sit on the light background of the other detail pages (see
+   the override at the end of this stylesheet). Heights are
    kept tight (especially on phones, where the long service names wrap
    to three or four short lines) so the grid stays neat and
    proportionate instead of oversized. Service order everywhere:
@@ -869,11 +863,11 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
 }
 
 /* Who We Are detail — What Defines Us: same design as the other
-   detail pages. It sits in the standard translucent tab panel with
-   the standard left-aligned section head (eyebrow, heading, lede).
+   detail pages. It sits in the standard tab panel with the standard
+   left-aligned section head (eyebrow, heading, lede).
    Our Vision and Our Mission are plain paragraphs directly on the
    panel, like the About Varenix copy and the What We Do detail text
-   (teal sub-heading, light paragraph) — no white boxes. Our Core
+   (teal sub-heading, muted paragraph) — no white boxes. Our Core
    Values stays as a full-width card below with each value in a
    teal-soft chip, like the Industries skill chips. */
 .purpose-copy h3{margin:0 0 8px;font-size:1.2rem;color:var(--teal-2)}
@@ -1207,21 +1201,58 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 @media(max-width:340px){
   #home .home-services .svc-pill,#services .home-services .svc-pill{font-size:.66rem;letter-spacing:-.01em}
 }
-/* Home screen only: V matched to the banner Karthik shared
-   (white left stroke, bright cyan swoosh right stroke, wide open V).
-   Detail pages keep the previous V: showPage() sets body[data-route],
-   and only the home route swaps the mark in header and footer.
-   The desktop header is light, so there the banner V sits on a navy
-   tile -- the white stroke needs the dark ground it has in the banner.
-   The navy mobile header and footer show the V directly, no tile. */
-.brand-v-banner{display:none}
-body[data-route="home"] .brand-v-current{display:none}
-body[data-route="home"] .brand-v-banner{display:block;width:60px;height:39px;flex:none}
-body[data-route="home"] footer .brand-v-banner{width:60px!important;height:39px!important}
-.brand-v-banner .bv-bg{display:none}
-@media(min-width:1121px){body[data-route="home"] header .brand-v-banner .bv-bg{display:block}}
-@media(max-width:1120px){body[data-route="home"] header .brand-v-banner{width:54px;height:35px}}
-@media(max-width:640px){body[data-route="home"] header .brand-v-banner{width:52px;height:34px}}
+/* Banner V on every page (Karthik, Dec 28): the wide open V from his
+   banner -- white left stroke, bright cyan swoosh right stroke -- in
+   the header and footer on Home and all detail pages alike.
+   No tile/box behind it anywhere, so desktop aligns with the mobile
+   version: same mark, same size, sitting directly beside VARENIX.
+   The desktop header is light, so there only the left stroke turns
+   navy (a white stroke would vanish); on the navy mobile header and
+   footer it stays white exactly as in the banner. */
+.brand .brand-v-banner{display:block;width:60px;height:39px;flex:none}
+footer .brand .brand-v-banner{width:60px!important;height:39px!important}
+@media(min-width:1121px){header .brand .brand-v-banner stop.bv-l1{stop-color:#14509e}header .brand .brand-v-banner stop.bv-l2{stop-color:#062544}}
+@media(max-width:1120px){header .brand .brand-v-banner{width:54px;height:35px}}
+@media(max-width:640px){header .brand .brand-v-banner{width:52px;height:34px}}
+
+/* PARKED for a later version (Karthik, Dec 28): the light background
+   for the Who We Are + What We Do detail pages below is reverted for
+   now -- those pages are back on the dark navy section -- and kept
+   here to reapply later on request. Do not delete.
+ ===== Who We Are + What We Do detail pages: light background =====
+   These two detail pages now sit on the same light background as the
+   other detail pages (Industries, Careers and Contact on --bg, How We
+   Work and Insights on --surface-2) instead of the dark navy section
+   Home keeps. The tab buttons become white cards with navy labels
+   (the selected tab stays filled teal, as before), the tab panel
+   takes the pale --surface-2 ground the Insights section uses so the
+   white cards inside it still stand out, and the copy that was light
+   on navy returns to the standard ink/muted/teal of the other pages.
+   The navy trust boxes and Best For boxes stay navy, matching the
+   landing page trust bar and the Industries call-to-action box.
+   Scoped to #who/#services so Home's dark section is untouched. 
+:is(#who,#services) .detail-tabs{background:var(--bg);color:var(--ink);border-top:0}
+:is(#who,#services) .detail-tabs .eyebrow{color:var(--teal)}
+:is(#who,#services) .detail-tabs .sec-head p,
+:is(#who,#services) .detail-tabs .svc-tab-lede,
+:is(#who,#services) .detail-tabs .about-copy p,
+:is(#who,#services) .detail-tabs .purpose-copy p{color:var(--muted)}
+:is(#who,#services) .detail-tabs .about-copy .about-tagline{color:var(--navy)}
+:is(#who,#services) .detail-tabs .svc-pill{background:var(--surface);border-color:var(--line);color:var(--navy);box-shadow:0 8px 22px rgba(6,37,68,.06)}
+:is(#who,#services) .detail-tabs .svc-pill:hover{border-color:var(--teal);background:var(--teal-soft)}
+:is(#who,#services) .detail-tabs .detail-tab-arrow{border-color:var(--line);background:var(--teal-soft);color:var(--teal)}
+:is(#who,#services) .detail-tabs .svc-pill.active,
+:is(#who,#services) .detail-tabs .svc-pill[aria-selected="true"]{background:linear-gradient(135deg,#006377,var(--teal));border-color:var(--teal-2);color:#fff}
+:is(#who,#services) .detail-tabs .svc-pill.active .detail-tab-arrow,
+:is(#who,#services) .detail-tabs .svc-pill[aria-selected="true"] .detail-tab-arrow{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.65);color:#fff}
+:is(#who,#services) .detail-tabs .svc-tab-panel{background:var(--surface-2);border-color:var(--line);color:var(--ink);box-shadow:0 14px 36px rgba(6,37,68,.08)}
+:is(#who,#services) .detail-tabs .svc-tab-panel .service-detail h3,
+:is(#who,#services) .detail-tabs .purpose-copy h3{color:var(--teal)}
+:is(#who,#services) .detail-tabs .service-detail li::before{background:var(--teal-soft);color:var(--teal)}
+:is(#who,#services) .detail-tabs .service-detail .best-for{background:linear-gradient(130deg,var(--navy),var(--navy-2));color:#fff}
+:is(#who,#services) .detail-tabs .service-detail .best-for p{color:#c9dcea}
+:is(#who,#services) .detail-tabs .service-detail .best-for small{color:var(--teal-2)}
+*/
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
@@ -1248,7 +1279,7 @@ body[data-route="home"] footer .brand-v-banner{width:60px!important;height:39px!
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-      <svg class="brand-v-current" viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgL" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgR" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgL)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgR)"/></svg><svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3560"/><stop offset="1" stop-color="#062544"/></linearGradient><linearGradient id="bvL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><rect class="bv-bg" x="0" y="0" width="96" height="62" rx="11" fill="url(#bvBg)"/><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvL)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvR)"/></g></svg>
+      <svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvL" x1="0" y1="0" x2="1" y2="1"><stop class="bv-l1" offset="0" stop-color="#ffffff"/><stop class="bv-l2" offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvL)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvR)"/></g></svg>
       <span><span class="brand-name">VΛRENIX</span><span class="brand-sub">TECH PRIVATE LIMITED</span></span>
     </a>
     <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span><span></span></button>
@@ -2282,7 +2313,7 @@ body[data-route="home"] footer .brand-v-banner{width:60px!important;height:39px!
     <div class="foot-grid">
       <div>
         <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-          <svg class="brand-v-current" viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgLf" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgRf" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgLf)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgRf)"/></svg><svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvBgF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3560"/><stop offset="1" stop-color="#062544"/></linearGradient><linearGradient id="bvLF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvRF" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><rect class="bv-bg" x="0" y="0" width="96" height="62" rx="11" fill="url(#bvBgF)"/><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvLF)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvRF)"/></g></svg>
+          <svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvLF" x1="0" y1="0" x2="1" y2="1"><stop class="bv-l1" offset="0" stop-color="#ffffff"/><stop class="bv-l2" offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvRF" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvLF)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvRF)"/></g></svg>
           <span><span class="brand-name">VΛRENIX</span><span class="brand-sub" style="color:#8fb2c9">TECH PRIVATE LIMITED</span></span>
         </a>
         <p style="max-width:22rem">People. Technology. Progress.<br><span class="tagline">Technology. Talent. Together.</span></p>
