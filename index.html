@@ -57,7 +57,6 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--surfa
 .brand{display:flex;align-items:center;gap:9px;text-decoration:none;min-height:40px}
 .brand svg{width:52px;height:38px;flex:none}
 .brand-name{font-weight:800;font-size:1.18rem;letter-spacing:.045em;color:var(--navy)}
-.brand-name .brand-x{background:linear-gradient(90deg,var(--navy) 52%,#009e8c 52%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;letter-spacing:0}
 .brand-sub{display:block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:.52rem;font-weight:700;letter-spacing:.26em;color:#40566c;margin-top:1px}
 .brand-sub::after{content:"";display:block;width:18px;height:2px;border-radius:2px;background:#00a08c;margin-top:4px}
 .nav-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:2px;margin-left:auto;align-items:center;padding:4px;background:color-mix(in srgb,var(--surface-2) 78%,transparent);border:1px solid var(--line);border-radius:24px}
@@ -216,7 +215,6 @@ details p{color:var(--muted);margin:0 0 18px}
 footer{background:var(--navy);color:#c9dcea;padding:64px 0 34px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:44px;margin-bottom:44px}
 footer .brand-name{color:#fff}
-footer .brand-name .brand-x{background-image:linear-gradient(90deg,#fff 52%,var(--teal-2) 52%)}
 footer .brand svg stop.vl1{stop-color:#4aa3df}
 footer .brand svg stop.vl2{stop-color:#1b6fb8}
 footer .brand svg stop.vr1{stop-color:#2ee6c8}
@@ -262,16 +260,10 @@ footer .foot-contact a{padding:3px 0;min-height:0}
 .page[hidden]{display:none!important}
 .page [tabindex="-1"]:focus{outline:none}
 .nav-links a[aria-current=page]{background:linear-gradient(135deg,var(--navy),var(--navy-2));color:#fff;box-shadow:0 4px 14px rgba(6,37,68,.24),inset 0 -2px 0 var(--teal-2)}
-.page-hero{background:linear-gradient(120deg,var(--navy),var(--navy-2));color:#fff;padding:36px 0 38px;position:relative;overflow:hidden}
-.page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 62%,rgba(0,184,196,.16) 62.2%,transparent 78%)}
-.page-hero .wrap{position:relative;z-index:1}
-.crumbs{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.86rem;font-weight:600;color:#9fc3d8;margin-bottom:12px}
-.crumbs a{color:#c9dcea;text-decoration:none;padding:4px 0}
-.crumbs a:hover{color:var(--teal-2);text-decoration:underline}
-.crumbs [aria-current]{color:#fff}
-.page-hero h1{font-size:clamp(2rem,4vw,2.9rem);margin:0 0 10px;max-width:18ch}
-.page-hero .page-lede{color:#c9dcea;font-size:1.04rem;max-width:44rem;margin:0}
-.page-hero + section{padding-top:44px}
+/* Detail screens open straight into their content (no breadcrumb /
+   title / lede header band), so the first section keeps the tighter
+   top spacing it had below that band. */
+.page:not(#home)>section:first-of-type{padding-top:44px}
 .service-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .service-card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 24px;text-decoration:none;transition:border-color .18s,transform .18s,box-shadow .18s}
 .service-card:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 12px 28px rgba(6,37,68,.10)}
@@ -305,10 +297,7 @@ footer .foot-contact a{padding:3px 0;min-height:0}
   .nav-links a{display:inline-flex;align-items:center;min-height:36px}
 }
 @media(max-width:720px){
-  .page-hero{padding:28px 0 30px}
-  .page-hero h1{font-size:clamp(1.9rem,9vw,2.4rem)}
-  .page-hero .page-lede{font-size:1rem}
-  .page-hero + section{padding-top:36px}
+  .page:not(#home)>section:first-of-type{padding-top:36px}
   .service-cards,.other-grid{grid-template-columns:1fr}
   .service-card{padding:20px}
   .page-next{flex-direction:column;align-items:stretch;padding-bottom:56px}
@@ -555,7 +544,6 @@ img,video{max-width:100%}
   .foot-base{flex-direction:column;gap:6px}
   footer{padding:52px 0 calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   footer ul a,footer .foot-contact a{overflow-wrap:anywhere}
-  .page-hero{padding:28px 0 30px}
   .page-next{flex-direction:column;align-items:stretch;padding-bottom:56px}
   .page-next .next-actions{flex-direction:column}
   .page-next .btn{width:100%}
@@ -648,7 +636,6 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
   header{background:linear-gradient(100deg,var(--navy),var(--navy-2) 62%,#073a52);border-bottom:2px solid var(--teal-2);box-shadow:0 10px 28px rgba(6,37,68,.28)}
   header.scrolled{box-shadow:0 14px 36px rgba(6,37,68,.38)}
   header .brand-name{color:#fff}
-  header .brand-name .brand-x{background-image:linear-gradient(90deg,#fff 52%,var(--teal-2) 52%)}
   header .brand-sub{color:#c9dcea}
   header .brand svg stop.vl1{stop-color:#4aa3df}
   header .brand svg stop.vl2{stop-color:#1b6fb8}
@@ -791,10 +778,8 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
 .detail-tabs .about-copy .about-tagline{color:var(--teal-2)}
 .detail-tabs .trust-bar{grid-column:1/-1;margin-top:0}
 .detail-tabs .trust-box{border:1px solid rgba(0,184,196,.4)}
-/* Who We Are detail page: white trust boxes on the navy section */
-#who .trust-box{background:#fff;color:var(--ink);border:1px solid rgba(0,184,196,.45);box-shadow:0 14px 34px rgba(0,0,0,.18)}
-#who .trust-box strong{color:var(--teal)}
-#who .trust-box span{color:var(--navy)}
+/* Who We Are trust bar matches the landing page: navy boxes, teal
+   figures, white labels, from the base .trust-box styles above. */
 .detail-tabs .define-card,.detail-tabs .leader-card{color:var(--ink)}
 @media(max-width:980px) and (min-width:861px){.svc-tab-panel{padding:34px}}
 @media(max-width:720px){.svc-tab-panel{padding:26px 20px}}
@@ -1222,6 +1207,21 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 @media(max-width:340px){
   #home .home-services .svc-pill,#services .home-services .svc-pill{font-size:.66rem;letter-spacing:-.01em}
 }
+/* Home screen only: V matched to the banner Karthik shared
+   (white left stroke, bright cyan swoosh right stroke, wide open V).
+   Detail pages keep the previous V: showPage() sets body[data-route],
+   and only the home route swaps the mark in header and footer.
+   The desktop header is light, so there the banner V sits on a navy
+   tile -- the white stroke needs the dark ground it has in the banner.
+   The navy mobile header and footer show the V directly, no tile. */
+.brand-v-banner{display:none}
+body[data-route="home"] .brand-v-current{display:none}
+body[data-route="home"] .brand-v-banner{display:block;width:60px;height:39px;flex:none}
+body[data-route="home"] footer .brand-v-banner{width:60px!important;height:39px!important}
+.brand-v-banner .bv-bg{display:none}
+@media(min-width:1121px){body[data-route="home"] header .brand-v-banner .bv-bg{display:block}}
+@media(max-width:1120px){body[data-route="home"] header .brand-v-banner{width:54px;height:35px}}
+@media(max-width:640px){body[data-route="home"] header .brand-v-banner{width:52px;height:34px}}
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
@@ -1243,13 +1243,13 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
   .ind-track{flex-wrap:wrap;overflow:visible}
 </style></noscript>
 </head>
-<body>
+<body data-route="home">
 
 <header>
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-      <svg viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgL" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgR" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgL)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgR)"/></svg>
-      <span><span class="brand-name">VΛRENI<span class="brand-x">X</span></span><span class="brand-sub">TECH PRIVATE LIMITED</span></span>
+      <svg class="brand-v-current" viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgL" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgR" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgL)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgR)"/></svg><svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3560"/><stop offset="1" stop-color="#062544"/></linearGradient><linearGradient id="bvL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><rect class="bv-bg" x="0" y="0" width="96" height="62" rx="11" fill="url(#bvBg)"/><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvL)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvR)"/></g></svg>
+      <span><span class="brand-name">VΛRENIX</span><span class="brand-sub">TECH PRIVATE LIMITED</span></span>
     </a>
     <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav class="nav-links" id="navLinks" aria-label="Main">
@@ -1713,11 +1713,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
   </section></div>
 
 <div class="page" id="who" data-page="who" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Who We Are</span></nav>
-    <h1 tabindex="-1">Who We Are</h1>
-    <p class="page-lede">Built on Experience – Driven by Talent – Focused on Future.</p>
-  </div></div>
   <section class="home-services detail-tabs">
     <div class="wrap">
       <div class="svc-pills" id="whoTabs" role="tablist" aria-label="Who We Are Sections">
@@ -1739,8 +1734,8 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
       </div>
       <div class="trust-bar" aria-label="Varenix at a Glance">
         <div class="trust-box"><strong>40+</strong><span>Years of Collective Industry Experience</span></div>
-        <div class="trust-box"><strong>12</strong><span>Industries We Serve</span></div>
-        <div class="trust-box"><strong>5</strong><span>Hiring Models, From Fulltime to Advisory</span></div>
+        <div class="trust-box"><strong>150,000+</strong><span>Candidate Network</span></div>
+        <div class="trust-box"><strong>PAN India</strong><span>Deployment Across Sectors</span></div>
       </div>
       </div>
       </div>
@@ -1795,11 +1790,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 </div>
 
 <div class="page" id="services" data-page="services" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">What We Do</span></nav>
-    <h1 tabindex="-1">What We Do</h1>
-    <p class="page-lede">Five ways to work with Varenix. Choose a service tab below to see what it covers and when it fits best.</p>
-  </div></div>
   <section class="home-services detail-tabs">
     <div class="wrap">
       <div class="sec-head">
@@ -1919,11 +1909,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 </div>
 
 <div class="page" id="industries" data-page="industries" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Industries We Serve</span></nav>
-    <h1 tabindex="-1">Industries We Serve</h1>
-    <p class="page-lede">Technology Talent. Industry Understanding. The Right Expertise.</p>
-  </div></div>
   <section>
     <div class="wrap">
       <div class="ind-intro">
@@ -2087,11 +2072,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 </div>
 
 <div class="page" id="how" data-page="how" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">How We Work</span></nav>
-    <h1 tabindex="-1">How We Work</h1>
-    <p class="page-lede">Every engagement follows the same disciplined rhythm, so you always know what happens next.</p>
-  </div></div>
 <!-- HOW WE WORK -->
   <section class="process">
     <div class="wrap">
@@ -2113,11 +2093,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 </div>
 
 <div class="page" id="insights" data-page="insights" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Insights</span></nav>
-    <h1 tabindex="-1">Insights</h1>
-    <p class="page-lede">Short reads from the Varenix team on the choices behind effective hiring.</p>
-  </div></div>
 <!-- INSIGHTS -->
   <section class="insights">
     <div class="wrap">
@@ -2163,11 +2138,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 
 
 <div class="page" id="careers" data-page="careers" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Careers</span></nav>
-    <h1 tabindex="-1">Careers</h1>
-    <p class="page-lede">Build your future with Varenix. Tell us about your skills and the kind of work you want next, and our team will reach out when a matching opportunity opens.</p>
-  </div></div>
   <section>
     <div class="wrap contact-grid">
       <div class="contact-copy">
@@ -2225,11 +2195,6 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
 </div>
 
 <div class="page" id="contact" data-page="contact" hidden>
-  <div class="page-hero"><div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Contact Us</span></nav>
-    <h1 tabindex="-1">Contact Us</h1>
-    <p class="page-lede">Share a few details about your hiring need — or your next career move — and send your enquiry in under a minute.</p>
-  </div></div>
 <!-- CONTACT -->
   <section>
     <div class="wrap contact-grid">
@@ -2317,8 +2282,8 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
     <div class="foot-grid">
       <div>
         <a class="brand" href="#home" aria-label="Varenix Tech Private Limited — Home">
-          <svg viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgLf" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgRf" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgLf)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgRf)"/></svg>
-          <span><span class="brand-name">VΛRENI<span class="brand-x">X</span></span><span class="brand-sub" style="color:#8fb2c9">TECH PRIVATE LIMITED</span></span>
+          <svg class="brand-v-current" viewBox="0 0 76 56" aria-hidden="true"><defs><linearGradient id="lgLf" x1="0" y1="0" x2="1" y2="1"><stop class="vl1" offset="0" stop-color="#14509e"/><stop class="vl2" offset="1" stop-color="#062544"/></linearGradient><linearGradient id="lgRf" x1="1" y1="0" x2="0" y2="1"><stop class="vr1" offset="0" stop-color="#00bfae"/><stop class="vr2" offset="1" stop-color="#007a63"/></linearGradient></defs><path d="M3 4c9 1 17 3 23 6 2 8 5 16 8 22 1 4-3 7-7 5C18 29 9 17 3 4Z" fill="url(#lgLf)"/><path d="M73 3c-11 0-19 4-26 13-5 9-12 20-20 30 3 6 10 8 15 4C51 37 63 17 73 3Z" fill="url(#lgRf)"/></svg><svg class="brand-v-banner" viewBox="0 0 96 62" aria-hidden="true"><defs><linearGradient id="bvBgF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a3560"/><stop offset="1" stop-color="#062544"/></linearGradient><linearGradient id="bvLF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e6f2"/></linearGradient><linearGradient id="bvRF" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00e8f2"/><stop offset=".55" stop-color="#00b7dd"/><stop offset="1" stop-color="#0098cf"/></linearGradient></defs><rect class="bv-bg" x="0" y="0" width="96" height="62" rx="11" fill="url(#bvBgF)"/><g transform="translate(4.5 3.5) scale(0.905 0.885)"><path d="M1 8h22c8 .2 13.5 3.8 16 11L41 34.5 28 54C19.5 39 9.5 22.5 1 8Z" fill="url(#bvLF)"/><path d="M95 1C82 .4 71.5 3.4 65.5 11 55 23.5 43 41.5 31 55.5c-3.4 4.2.2 7.9 7.5 7.2 6-.6 11.5-4.7 16.5-10.7C68 41 84 17 95 1Z" fill="url(#bvRF)"/></g></svg>
+          <span><span class="brand-name">VΛRENIX</span><span class="brand-sub" style="color:#8fb2c9">TECH PRIVATE LIMITED</span></span>
         </a>
         <p style="max-width:22rem">People. Technology. Progress.<br><span class="tagline">Technology. Talent. Together.</span></p>
       </div>
@@ -2425,6 +2390,7 @@ function routeFromHash(){
 function showPage(route,focusHeading){
   var service=isServiceRoute(route);
   var pageRoute=service?'services':route;
+  document.body.dataset.route=pageRoute;
   document.querySelectorAll('.page').forEach(function(page){
     page.hidden=page.dataset.page!==pageRoute;
   });
@@ -2445,8 +2411,8 @@ function showPage(route,focusHeading){
   }
   window.scrollTo(0,0);
   if(focusHeading){
-    var heading=document.querySelector('.page[data-page="'+pageRoute+'"] h1');
-    if(heading)heading.focus({preventScroll:true});
+    var heading=document.querySelector('.page[data-page="'+pageRoute+'"] h1, .page[data-page="'+pageRoute+'"] h2');
+    if(heading){if(!heading.hasAttribute('tabindex'))heading.setAttribute('tabindex','-1');heading.focus({preventScroll:true});}
   }
 }
 window.addEventListener('hashchange',function(){

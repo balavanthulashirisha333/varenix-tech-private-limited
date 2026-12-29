@@ -168,3 +168,5 @@ header, mobile header, footer, and favicon. V now dominates.
 The five What We Do buttons now sit in one smaller line on Home
 and the What We Do detail page, desktop and mobile. Detail-page
 buttons use the short names; panel headings keep the full names.
+What Defines Us now uses the same panel, heading alignment, and
+white-card design as the other details pages.

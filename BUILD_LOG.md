@@ -140,3 +140,12 @@ Domain: varenixtech.com
 - What We Do buttons: one line of five smaller buttons on Home and
   detail page, desktop and mobile; short button names on detail
   page, full formal names retained in panel headings.
+- What Defines Us rebuilt in the shared tab-panel/white-card design
+  to align with About Varenix and Our Leadership; wording unchanged.
+- What Defines Us: Vision/Mission boxes removed, now plain
+  paragraphs like other detail pages; Core Values unchanged.
+- Who We Are trust bar now matches landing page (navy, 40+ / 150,000+ / PAN India).
+- Three-line top section (breadcrumb/title/lede) removed from all detail screens.
+- Home screen only: V logo matched to Karthik's banner (white left
+  stroke, cyan swoosh right stroke); detail pages keep previous V.
+- X in VARENIX wordmark no longer coloured; one solid colour everywhere.
