@@ -149,3 +149,17 @@ Domain: varenixtech.com
 - Home screen only: V logo matched to Karthik's banner (white left
   stroke, cyan swoosh right stroke); detail pages keep previous V.
 - X in VARENIX wordmark no longer coloured; one solid colour everywhere.
+- Who We Are / What We Do detail pages now light background matching
+  Industries, Careers and other detail pages; Home dark section unchanged.
+- Banner V logo now site-wide (header/footer/favicon, all pages);
+  desktop navy tile removed so it aligns with mobile.
+- Light-bg change for Who We Are / What We Do reverted to dark navy;
+  light version parked in file for later.
+- Light background restored for Who We Are / What We Do detail pages.
+- Desktop header synced to mobile: deep navy, white logo/tabs, teal selected.
+- What We Do / How We Work detail headings single line desktop+mobile.
+  No other pages touched; fit-in-screen compaction not applied.
+- All detail-page headings synced to one size, one line; What We Do
+  inner-tab headings match parent size. Home unchanged.
+- Detail-page type hierarchy: main headings largest, sub-headings
+  below, body text below that; main/sub headings one line.

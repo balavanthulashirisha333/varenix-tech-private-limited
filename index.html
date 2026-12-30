@@ -22,8 +22,7 @@
      submits when the page is hosted. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; media-src 'self' data: blob:; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; base-uri 'none'; form-action 'self'">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" media="(max-width:1120px)" content="#062544">
-<meta name="theme-color" content="#f7fafb">
+<meta name="theme-color" content="#062544">
 <style>
 /* One light palette on every device: the site must look the same on a
    phone (even with system dark mode on) as it does on desktop. */
@@ -627,7 +626,8 @@ header .wrap{width:min(1360px,calc(100% - 40px))}
    The white header bar and white menu panel read as a plain white
    border on phones, so below the desktop breakpoint the header and
    its hamburger menu flip to the brand navy (as in the footer and
-   service strip) with white text. Desktop keeps the light header. */
+   service strip) with white text. Desktop now matches this navy
+   header too (see the desktop sync block at the end of the sheet). */
 @media(max-width:1120px){
   header{background:linear-gradient(100deg,var(--navy),var(--navy-2) 62%,#073a52);border-bottom:2px solid var(--teal-2);box-shadow:0 10px 28px rgba(6,37,68,.28)}
   header.scrolled{box-shadow:0 14px 36px rgba(6,37,68,.38)}
@@ -1206,20 +1206,15 @@ footer ul a,footer .foot-contact li,footer .foot-contact a{display:inline-flex;a
    the header and footer on Home and all detail pages alike.
    No tile/box behind it anywhere, so desktop aligns with the mobile
    version: same mark, same size, sitting directly beside VARENIX.
-   The desktop header is light, so there only the left stroke turns
-   navy (a white stroke would vanish); on the navy mobile header and
-   footer it stays white exactly as in the banner. */
+   The header is navy on desktop and mobile alike (Dec 28), so the
+   white left stroke shows exactly as in the banner everywhere. */
 .brand .brand-v-banner{display:block;width:60px;height:39px;flex:none}
 footer .brand .brand-v-banner{width:60px!important;height:39px!important}
-@media(min-width:1121px){header .brand .brand-v-banner stop.bv-l1{stop-color:#14509e}header .brand .brand-v-banner stop.bv-l2{stop-color:#062544}}
 @media(max-width:1120px){header .brand .brand-v-banner{width:54px;height:35px}}
 @media(max-width:640px){header .brand .brand-v-banner{width:52px;height:34px}}
 
-/* PARKED for a later version (Karthik, Dec 28): the light background
-   for the Who We Are + What We Do detail pages below is reverted for
-   now -- those pages are back on the dark navy section -- and kept
-   here to reapply later on request. Do not delete.
- ===== Who We Are + What We Do detail pages: light background =====
+/* ===== Who We Are + What We Do detail pages: light background =====
+   Brought back Dec 28 at Karthik's request (previously parked).
    These two detail pages now sit on the same light background as the
    other detail pages (Industries, Careers and Contact on --bg, How We
    Work and Insights on --surface-2) instead of the dark navy section
@@ -1230,7 +1225,7 @@ footer .brand .brand-v-banner{width:60px!important;height:39px!important}
    on navy returns to the standard ink/muted/teal of the other pages.
    The navy trust boxes and Best For boxes stay navy, matching the
    landing page trust bar and the Industries call-to-action box.
-   Scoped to #who/#services so Home's dark section is untouched. 
+   Scoped to #who/#services so Home's dark section is untouched. */
 :is(#who,#services) .detail-tabs{background:var(--bg);color:var(--ink);border-top:0}
 :is(#who,#services) .detail-tabs .eyebrow{color:var(--teal)}
 :is(#who,#services) .detail-tabs .sec-head p,
@@ -1252,7 +1247,119 @@ footer .brand .brand-v-banner{width:60px!important;height:39px!important}
 :is(#who,#services) .detail-tabs .service-detail .best-for{background:linear-gradient(130deg,var(--navy),var(--navy-2));color:#fff}
 :is(#who,#services) .detail-tabs .service-detail .best-for p{color:#c9dcea}
 :is(#who,#services) .detail-tabs .service-detail .best-for small{color:var(--teal-2)}
-*/
+
+/* ===== Desktop header synced to mobile (Karthik, Dec 28) =====
+   The header bar carrying the logo and tabs now uses the same deep
+   navy as the mobile/tablet header (<=1120px block above) instead of
+   the light bar: same gradient, teal bottom edge and shadow, white
+   VARENIX with pale sub-line, and the tab pill becomes a translucent
+   panel on navy with pale labels, a soft white hover, and the same
+   filled-teal selected tab as the mobile menu. Layout, sizes and
+   alignment are unchanged -- colour only. */
+@media(min-width:1121px){
+  header{background:linear-gradient(100deg,var(--navy),var(--navy-2) 62%,#073a52);border-bottom:2px solid var(--teal-2);box-shadow:0 10px 28px rgba(6,37,68,.28)}
+  header.scrolled{box-shadow:0 14px 36px rgba(6,37,68,.38)}
+  header .brand-name{color:#fff}
+  header .brand-sub{color:#c9dcea}
+  header .nav-links{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+  header .nav-links a{color:#eaf4fa}
+  header .nav-links a:hover{background:rgba(255,255,255,.12);color:#fff;box-shadow:none}
+  header .nav-links a[aria-current=page]{background:linear-gradient(135deg,var(--teal),#0093a6);color:#fff;box-shadow:inset 0 -2px 0 var(--teal-2)}
+}
+
+/* ===== Detail-page type hierarchy: main > sub > text =====
+   Karthik, Dec 28: on the detail pages the sub-headings and
+   the text under the headings were looking bigger than the
+   main headings, because the one-line main size (3.7vw)
+   shrank below them on smaller screens. Every detail page
+   (Who We Are, What We Do, Industries, How We Work,
+   Insights, Careers, Contact Us) now follows one standard
+   scale, largest first:
+     main heading  --page-h   4.4vw, capped 3.25rem
+     sub-heading   --sub-h    inner-tab / CTA headings
+     industry name --ind-h    Industries slide headings
+     card heading  --sub2-h   every detail-page h3
+     lede / intro  --lede     text directly under a heading
+   Main and sub-headings stay on one line at every width:
+   nowrap plus a slight horizontal squeeze (scaleX, left
+   aligned) lets the main heading grow about a fifth taller
+   than before -- 52px on desktop, about 17px on a phone --
+   while the longest one ("Staffing and Recruitment,
+   Tailored to Your Goals.") still fits the full wrap width
+   on a single line. The What We Do inner-tab headings and
+   the Industries call-to-action take the next size down, so
+   they too fit one line inside their narrower columns
+   instead of wrapping at the main size. Detail .sec-head
+   blocks span the full wrap width; their lede paragraphs
+   keep the 760px measure. Home keeps its existing heading
+   sizes and wrapping, untouched. */
+:root{
+  --page-h:min(4.4vw,3.25rem);
+  --sub-h:clamp(.84rem,calc(2.2vw + .42rem),2.1rem);
+  --ind-h:clamp(.88rem,calc(1.6vw + .52rem),1.5rem);
+  --sub2-h:clamp(.86rem,calc(1.05vw + .56rem),1.22rem);
+  --lede:clamp(.88rem,calc(.35vw + .78rem),1.06rem);
+  --body:clamp(.875rem,calc(.3vw + .8rem),1rem);
+}
+.page:not(#home) .sec-head{max-width:none}
+.page:not(#home) .sec-head p{max-width:760px}
+/* Main headings: the biggest type on every detail page, one line */
+.page:not(#home) .sec-head h2,
+.page:not(#home) .sec-title{
+  font-size:var(--page-h);font-weight:800;line-height:1.12;
+  letter-spacing:-.035em;white-space:nowrap;
+  transform:scaleX(.86);transform-origin:left center;
+}
+/* Sub-headings: one step down, still one line in their column */
+#services .svc-tab-panel .service-detail h2,
+#industries .ind-cta h2{
+  font-size:var(--sub-h);font-weight:800;line-height:1.12;
+  letter-spacing:-.03em;white-space:nowrap;
+  transform:scaleX(.92);transform-origin:left center;
+}
+#industries .ind-detail h2{
+  font-size:var(--ind-h);font-weight:800;line-height:1.12;
+  letter-spacing:-.03em;white-space:nowrap;
+  transform:scaleX(.9);transform-origin:left center;
+}
+@media(max-width:380px){
+  /* Longest industry / CTA headings still fit one line */
+  #industries .ind-detail h2{font-size:.76rem}
+  #industries .ind-cta h2{font-size:.8rem}
+}
+/* Card / section sub-headings: one step down again */
+.page:not(#home) h3{
+  font-size:var(--sub2-h);font-weight:800;line-height:1.18;
+  letter-spacing:-.02em;
+  transform:scaleX(.88);transform-origin:left center;
+}
+#industries .cross-card h3{font-size:min(var(--sub2-h),1.05rem)}
+#industries .ind-detail h3{font-size:min(var(--sub2-h),.88rem)}
+/* Text under a heading: smaller than every heading above it */
+.page:not(#home) p,
+.page:not(#home) .service-detail li,
+.page:not(#home) .contact-list li,
+.page:not(#home) .checks li{font-size:var(--body)}
+.page:not(#home) .sec-head p,
+.page:not(#home) .svc-tab-lede,
+.page:not(#home) .ind-intro p,
+.page:not(#home) .contact-copy p{font-size:var(--lede)}
+.page:not(#home) .privacy-box p{font-size:var(--body)}
+.page:not(#home) .values-grid li{font-size:var(--body)}
+.page:not(#home) .skill-grid li{
+  font-size:clamp(.8rem,calc(.25vw + .72rem),.86rem);
+}
+.page:not(#home) .form-note{font-size:.9rem}
+.page:not(#home) summary{
+  font-size:clamp(.88rem,calc(.3vw + .8rem),1.02rem);
+}
+.page:not(#home) .about-copy .about-tagline{
+  font-size:clamp(.88rem,calc(.5vw + .7rem),1.08rem);
+}
+.page:not(#home) .contact-person strong,
+.page:not(#home) .privacy-box strong{
+  font-size:clamp(.92rem,calc(.3vw + .84rem),1rem);
+}
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
