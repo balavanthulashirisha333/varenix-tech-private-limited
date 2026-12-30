@@ -1360,6 +1360,137 @@ footer .brand .brand-v-banner{width:60px!important;height:39px!important}
 .page:not(#home) .privacy-box strong{
   font-size:clamp(.92rem,calc(.3vw + .84rem),1rem);
 }
+
+/* ===== Space-utilization pass (Dec 29, separate version kept) =====
+   Compared against corporate staffing-site practice: one restrained
+   type scale (main > sub > card > lede > body > label), one spacing
+   scale, related content close together, shared components identical
+   on every surface. No content removed; logo, navy header, light
+   Who/What detail backgrounds, one-line synced detail headings,
+   five-in-one-row service buttons and the tabs-only hamburger are
+   all preserved. This layer only tightens wasted space and removes
+   the remaining size/alignment mismatches, Home included. */
+:root{
+  --gap:16px; --box-pad:22px; --panel-pad:28px;
+  --sub2-h:clamp(.95rem,calc(1.1vw + .68rem),1.25rem);
+  --lede:clamp(.9rem,calc(.35vw + .78rem),1.06rem);
+  --body:clamp(.875rem,calc(.3vw + .8rem),1rem);
+}
+body{line-height:1.55}
+section{padding:56px 0}
+.sec-head{margin-bottom:26px;max-width:920px}
+.sec-head p{max-width:760px}
+.sec-head h2,.sec-title{margin:10px 0}
+.eyebrow{font-size:.78rem}
+.page:not(#home)>section:first-of-type{padding-top:32px}
+.page-next{padding:24px 0 44px}
+.ind-head{margin-bottom:26px}
+.ind-detail-head{margin:24px 0 10px}
+.trust-bar{margin-top:28px}
+.trust-box strong{font-size:1.9rem}
+.about-grid,.why-grid,.hero-grid,.home-video-grid{gap:40px}
+.contact-grid{gap:36px}
+.svc-panel,.service-detail{gap:32px}
+.checks{margin:20px 0 24px;gap:14px 24px}
+.svc-checks,.service-detail ul{margin:16px 0;gap:10px}
+.steps .step{padding:22px 16px 0}
+.step::before{left:16px}
+.dual p{margin-bottom:18px}
+form .form-actions{margin-top:16px}
+textarea{min-height:92px}
+input,select{height:44px;min-height:44px}
+.contact-list{margin:18px 0;gap:10px}
+.contact-people{margin-bottom:20px}
+.privacy-box{margin-bottom:20px}
+.leader-head{min-height:52px;margin-bottom:12px}
+.leader-initials{width:52px;height:52px;font-size:1rem}
+.leader-card p{margin-bottom:10px}
+.purpose-copy h3:not(:first-child){margin-top:22px}
+#who-panel-defines .purpose-values{margin-top:24px}
+.values-grid li{min-height:40px;padding:8px 12px}
+.skill-chips li,.skill-grid li{min-height:34px;padding:7px 11px}
+.skill-grid li{padding-left:34px}
+.ind-track{padding:4px 4px 14px}
+.ind-photo{aspect-ratio:16/9}
+.ind-tile-body,.ind-detail-body{gap:10px}
+summary{min-height:46px;padding:10px 0}
+details p{padding-bottom:16px}
+footer{padding-top:44px}
+.foot-grid{gap:32px;margin-bottom:28px}
+.foot-base{padding-top:18px}
+.contact-img{height:210px}
+
+/* Home type scale, synced with the detail pages:
+   h1 > section h2 > panel/dual sub > card h3 > lede > body */
+#home h1{font-size:clamp(2.4rem,4.6vw,3.5rem);margin:14px 0 16px}
+#home .lede{font-size:1.06rem;margin-bottom:22px}
+#home .sec-head h2,#home .sec-title,#home .home-video-copy h2{font-size:clamp(1.8rem,3.2vw,2.5rem)}
+#home .sec-head p,#home .home-video-copy p,#home .about-copy p,#home .contact-copy p{font-size:1rem}
+#home .svc-panel h3,#home .dual h3{font-size:1.5rem;margin:0 0 10px}
+#home .card h3,#home .ind-tile h3{font-size:1.25rem}
+#home .focus-card h3,#home .step h3,#home .focus h3{font-size:1.12rem}
+#home .hero-card strong{font-size:1rem}
+#home .about-tagline{font-size:1.05rem;margin-bottom:12px}
+#home .about-copy p{margin:0 0 14px}
+
+/* Home space: shorter hero and imagery, tighter rhythm */
+.hero{padding:44px 0 48px}
+.hero-media .main-img{height:460px}
+.hero-card{left:20px;bottom:20px;padding:18px 20px;max-width:290px}
+.home-video{padding-top:56px}
+.about-grid img{height:400px}
+.why-grid img{height:390px}
+.home-about .about-copy .btn{margin-top:6px}
+
+@media(max-width:980px){
+  section{padding:48px 0}
+  .sec-head{margin-bottom:24px}
+  .about-grid,.why-grid,.hero-grid,.home-video-grid,.contact-grid{gap:28px}
+  .hero{padding:40px 0 44px}
+  .hero-media .main-img{height:380px}
+  .about-grid img,.why-grid img{height:320px}
+  .svc-panel,.service-detail{gap:24px}
+}
+@media(max-width:720px){
+  section{padding:40px 0}
+  .page:not(#home)>section:first-of-type{padding-top:24px}
+  .sec-head{margin-bottom:20px}
+  .ind-head{margin-bottom:20px}
+  .hero{padding:32px 0 36px}
+  #home h1{font-size:clamp(2rem,9.5vw,2.5rem);margin:12px 0 14px}
+  #home .lede{font-size:1rem;margin-bottom:18px}
+  #home .sec-head h2,#home .sec-title{font-size:clamp(1.55rem,6.8vw,2rem)}
+  #home .svc-panel h3,#home .dual h3{font-size:1.3rem}
+  #home .card h3,#home .ind-tile h3{font-size:1.15rem}
+  .hero-media .main-img{height:270px}
+  .hero-card{margin-top:12px;padding:16px 18px}
+  .about-grid img,.why-grid img{height:230px}
+  .contact-img{height:180px}
+  .about-grid,.why-grid,.hero-grid,.home-video-grid,.contact-grid{gap:24px}
+  .trust-bar{grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+  .trust-box{padding:16px 12px}
+  .trust-box strong{font-size:1.15rem;margin-bottom:6px}
+  .trust-box span{font-size:.74rem;line-height:1.35}
+  .steps .step{padding:20px 0 2px 28px}
+  .step::before{left:0}
+  .checks{gap:12px;margin:16px 0 20px}
+  .page-next{padding:20px 0 36px}
+  footer{padding-top:36px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:24px 20px;margin-bottom:24px}
+  .foot-grid>div:first-child{grid-column:1/-1}
+  .foot-grid>div:last-child{grid-column:1/-1}
+  footer h4{margin-bottom:10px}
+}
+@media(max-width:640px){
+  :root{--gap:12px;--box-pad:18px;--panel-pad:20px}
+  .svc-panel,.svc-tab-panel,.ind-cta,form{padding:20px 16px}
+  .dual>div{padding:22px 18px}
+}
+@media(max-width:380px){
+  .trust-box{padding:14px 10px}
+  .trust-box strong{font-size:1.02rem}
+  .trust-box span{font-size:.7rem}
+}
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
