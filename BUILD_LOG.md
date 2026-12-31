@@ -163,3 +163,15 @@ Domain: varenixtech.com
   inner-tab headings match parent size. Home unchanged.
 - Detail-page type hierarchy: main headings largest, sub-headings
   below, body text below that; main/sub headings one line.
+- Space-utilization pass Dec 29, 2026: Home and detail pages,
+  one type scale main>sub>card>lede>body, tighter spacing,
+  unified gaps/padding, phone card-heading size fixed.
+  Pre-pass version kept separately.
+- Header about double height, larger logo/wordmark and menu tab
+  buttons; landing text executive search; How We Work heading
+  A Clear Path from Brief to Onboard (Home and detail).
+- Mobile menu repair after header enlargement: eight uniform
+  full-width navy rows, label left, chevron right.
+- Menu bar back to earlier slim height inside tall header banner;
+  mobile dropdown rows back to earlier uniform height.
+- Header banner height -15%; menu bar height and width +5%.

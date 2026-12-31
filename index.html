@@ -1491,6 +1491,200 @@ footer{padding-top:44px}
   .trust-box strong{font-size:1.02rem}
   .trust-box span{font-size:.7rem}
 }
+
+/* ===== Bigger header (Karthik, Dec 30) =====
+   The header bar carrying the Varenix logo and menu tabs is now
+   about double its previous height (~60px -> ~122px desktop,
+   ~62px -> ~118-124px tablet/phone): the banner V and VARENIX
+   wordmark roughly double, the sub-line grows with them, and the
+   menu tab buttons double in height with larger type and wider
+   padding. The hamburger button and its menu rows grow to match
+   on tablet/phone. Footer logo and all page content unchanged;
+   header keeps the shared 1220px content edges, and long tab
+   labels may wrap inside their taller button rather than push
+   the bar wider on narrower desktop windows. */
+header .nav{min-height:122px;padding:18px 0;gap:24px}
+header .brand{gap:16px;min-height:84px;flex:none}
+header .brand .brand-v-banner{width:118px;height:76px}
+header .brand-name{font-size:2.05rem}
+header .brand-sub{font-size:.8rem;letter-spacing:.24em;margin-top:3px;white-space:nowrap}
+header .brand-sub::after{width:34px;height:3px;margin-top:7px}
+header .nav-links{gap:4px;padding:8px;border-radius:46px;min-width:0}
+header .nav-links a{display:inline-flex;align-items:center;justify-content:center;min-height:68px;min-width:0;padding:12px 14px;font-size:1rem;line-height:1.2;text-align:center;white-space:normal}
+section[id],div[id]{scroll-margin-top:140px}
+@media(max-width:1380px) and (min-width:1121px){
+  header .nav{gap:18px;padding:16px 0;min-height:118px}
+  header .brand{gap:12px;min-height:72px}
+  header .brand .brand-v-banner{width:96px;height:62px}
+  header .brand-name{font-size:1.7rem}
+  header .brand-sub{font-size:.68rem;letter-spacing:.2em}
+  header .nav-links a{min-height:64px;padding:10px 11px;font-size:.94rem}
+}
+@media(max-width:1120px){
+  header .nav{min-height:124px;padding:20px 0;gap:14px}
+  header .brand{gap:12px;min-height:72px}
+  header .brand .brand-v-banner{width:100px;height:65px}
+  header .brand-name{font-size:1.9rem}
+  header .brand-sub{font-size:.74rem;letter-spacing:.2em}
+  header .menu-toggle{width:72px;height:72px;border-radius:18px;gap:6px}
+  header .menu-toggle span{width:28px;height:4px}
+  header.nav-open .menu-toggle span:nth-child(1){transform:translateY(10px) rotate(45deg)}
+  header.nav-open .menu-toggle span:nth-child(3){transform:translateY(-10px) rotate(-45deg)}
+  header .nav-links{top:calc(100% + 10px);padding:12px;border-radius:24px;max-height:calc(100dvh - 156px)}
+  header .nav-links a{min-height:64px;padding:14px 16px;font-size:1.08rem;border-radius:16px}
+  header .nav-links a::after{font-size:1.55rem}
+}
+@media(max-width:640px){
+  header .nav{min-height:118px;padding:18px 0;gap:10px}
+  header .brand{gap:10px;min-height:64px}
+  header .brand .brand-v-banner{width:84px;height:55px}
+  header .brand-name{font-size:1.62rem}
+  header .brand-sub{font-size:.64rem;letter-spacing:.14em}
+  header .brand-sub::after{width:26px;margin-top:6px}
+  header .menu-toggle{width:64px;height:64px;border-radius:16px}
+  header .nav-links a{min-height:60px;font-size:1.02rem}
+}
+@media(max-width:380px){
+  header .nav{min-height:112px;padding:16px 0;gap:8px}
+  header .brand{gap:8px;min-height:56px}
+  header .brand .brand-v-banner{width:72px;height:47px}
+  header .brand-name{font-size:1.42rem}
+  header .brand-sub{font-size:.56rem;letter-spacing:.1em}
+  header .menu-toggle{width:56px;height:56px;border-radius:14px}
+}
+
+/* ===== Mobile menu repair (Dec 30) =====
+   The bigger-header block above disturbed the phone/tablet menu
+   three ways, all fixed here without shrinking the header:
+   1. Its desktop tab rule (header .nav-links a, centred) outranked
+      the mobile row rule, so menu labels and chevrons bunched in
+      the centre instead of label-left / chevron-right.
+   2. The brand was flex:none at its doubled size, so on narrower
+      phones brand + hamburger overflowed the bar and pushed the
+      hamburger toward/off the edge. Brand pieces now scale with
+      viewport width below 640px and the brand may shrink.
+   3. Menu rows at 60-64px made the eight-row panel taller than
+      most phone screens, hiding the last tabs behind an inner
+      scroll. Rows are back to one uniform 52px on phones so all
+      eight tabs show at once under the tall header. */
+@media(max-width:1120px){
+  header .brand{flex:0 1 auto;min-width:0}
+  header .brand>span{min-width:0}
+  header .menu-toggle{flex:none}
+  header .nav-links a{display:flex;justify-content:space-between;text-align:left}
+}
+@media(max-width:640px){
+  header .brand .brand-v-banner{width:min(84px,22vw);height:min(55px,14.4vw)}
+  header .brand-name{font-size:min(1.62rem,6.2vw)}
+  header .brand-sub{font-size:min(.64rem,2.55vw);letter-spacing:.12em}
+  header .menu-toggle{width:clamp(48px,16vw,64px);height:clamp(48px,16vw,64px)}
+  header .nav-links{gap:2px;padding:10px}
+  header .nav-links a{min-height:52px;padding:12px 16px;font-size:1rem}
+}
+
+/* ===== Menu bar back to its earlier height (Karthik, Dec 30) =====
+   The total header banner height and the larger logo stay as they
+   are; only the menu bar returns to the slim size it had a couple
+   of days earlier. Desktop: the one-row pill bar is back to 4px
+   padding with 34px one-line tabs (labels no longer wrap inside
+   tall 68px buttons), vertically centred in the tall header.
+   Tablet/phone: the dropdown panel and its rows return to the
+   earlier 8px padding / 44px uniform rows, label left and chevron
+   right, so all eight tabs fit comfortably under the header. */
+@media(min-width:1121px){
+  header .nav-links{align-items:center;gap:2px;padding:4px;border-radius:24px}
+  header .nav-links a{min-height:34px;padding:6px 10px;font-size:.8rem;line-height:1.2;white-space:nowrap}
+}
+@media(max-width:1380px) and (min-width:1121px){
+  header .nav-links a{padding:6px 8px}
+}
+@media(max-width:1120px){
+  header .nav-links{top:calc(100% + 8px);gap:2px;padding:8px;border-radius:20px}
+  header .nav-links a{min-height:44px;padding:9px 12px;font-size:.95rem;border-radius:12px}
+  header .nav-links a::after{font-size:1.35rem}
+}
+
+/* ===== Header banner -15%, menu bar +5% (Karthik, Dec 30) =====
+   The whole header banner component (bar height, vertical padding,
+   banner V, VARENIX wordmark, sub-line and hamburger) scales to
+   85% of the doubled size above at every breakpoint, so the navy
+   bar itself is 15% shorter while keeping its proportions:
+   122px -> 103.7px desktop, 118px -> 100.3px small desktop/phone,
+   124px -> 105.4px tablet, 112px -> 95.2px narrow phone.
+   The menu bar then grows 5% in both height and width: desktop
+   pill tabs 34px -> 35.7px tall with type and padding scaled 1.05x
+   (so the pill is ~5% wider too, labels still one line, centred in
+   the shorter header); tablet dropdown panel 420px -> 441px wide
+   with 44px -> 46.2px rows; phone rows grow the same 5% while the
+   panel stays full-width between its 16px screen edges. Mobile
+   menu rows stay uniform, label left, chevron right. */
+header .nav{min-height:103.7px;padding:15.3px 0;gap:20.4px}
+header .brand{gap:13.6px;min-height:71.4px}
+header .brand .brand-v-banner{width:100.3px;height:64.6px}
+header .brand-name{font-size:1.7425rem}
+header .brand-sub{font-size:.68rem;margin-top:2.55px}
+header .brand-sub::after{width:28.9px;height:2.55px;margin-top:5.95px}
+section[id],div[id]{scroll-margin-top:119px}
+@media(max-width:1380px) and (min-width:1121px){
+  header .nav{gap:15.3px;padding:13.6px 0;min-height:100.3px}
+  header .brand{gap:10.2px;min-height:61.2px}
+  header .brand .brand-v-banner{width:81.6px;height:52.7px}
+  header .brand-name{font-size:1.445rem}
+  header .brand-sub{font-size:.578rem}
+}
+@media(max-width:1120px){
+  header .nav{min-height:105.4px;padding:17px 0;gap:11.9px}
+  header .brand{gap:10.2px;min-height:61.2px}
+  header .brand .brand-v-banner{width:85px;height:55.25px}
+  header .brand-name{font-size:1.615rem}
+  header .brand-sub{font-size:.629rem}
+  header .menu-toggle{width:61.2px;height:61.2px;border-radius:15.3px;gap:5.1px}
+  header .menu-toggle span{width:23.8px;height:3.4px}
+  header.nav-open .menu-toggle span:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+  header.nav-open .menu-toggle span:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+  header .nav-links{max-height:calc(100dvh - 132.6px)}
+}
+@media(max-width:640px){
+  header .nav{min-height:100.3px;padding:15.3px 0;gap:8.5px}
+  header .brand{gap:8.5px;min-height:54.4px}
+  header .brand .brand-v-banner{width:71.4px;height:46.75px}
+  header .brand-name{font-size:1.377rem}
+  header .brand-sub{font-size:.544rem}
+  header .brand-sub::after{width:22.1px;margin-top:5.1px}
+  header .menu-toggle{width:54.4px;height:54.4px;border-radius:13.6px}
+}
+@media(max-width:380px){
+  header .nav{min-height:95.2px;padding:13.6px 0;gap:6.8px}
+  header .brand{gap:6.8px;min-height:47.6px}
+  header .brand .brand-v-banner{width:61.2px;height:39.95px}
+  header .brand-name{font-size:1.207rem}
+  header .brand-sub{font-size:.476rem}
+  header .menu-toggle{width:47.6px;height:47.6px;border-radius:11.9px}
+}
+/* Brand/hamburger viewport scaling from the mobile menu repair,
+   likewise at 85% so narrow phones keep the same fit. */
+@media(max-width:640px){
+  header .brand .brand-v-banner{width:min(71.4px,18.7vw);height:min(46.75px,12.24vw)}
+  header .brand-name{font-size:min(1.377rem,5.27vw)}
+  header .brand-sub{font-size:min(.544rem,2.1675vw)}
+  header .menu-toggle{width:clamp(40.8px,13.6vw,54.4px);height:clamp(40.8px,13.6vw,54.4px)}
+}
+/* Menu bar: +5% height and width. */
+@media(min-width:1121px){
+  header .nav-links{gap:2.1px;padding:4.2px;border-radius:25.2px}
+  header .nav-links a{min-height:35.7px;padding:6.3px 10.5px;font-size:.84rem}
+}
+@media(max-width:1380px) and (min-width:1121px){
+  header .nav-links a{padding:6.3px 8.4px}
+}
+@media(max-width:1120px){
+  header .nav-links{top:calc(100% + 8.4px);right:24px;width:min(441px,calc(100% - 48px));gap:2.1px;padding:8.4px;border-radius:21px}
+  header .nav-links a{min-height:46.2px;padding:9.45px 12.6px;font-size:.9975rem;border-radius:12.6px}
+  header .nav-links a::after{font-size:1.4175rem}
+}
+@media(max-width:640px){
+  header .nav-links{left:16px;right:16px;width:auto}
+}
 </style>
 <noscript><style>
   /* If scripts are unavailable the page still shows everything:
@@ -1543,7 +1737,7 @@ footer{padding-top:44px}
       <div>
         <span class="eyebrow">Technology · Talent · Together</span>
         <h1 tabindex="-1">Connecting Talent.<br>Powering <span class="accent">Technology.</span></h1>
-        <p class="lede">Varenix Tech Private Limited helps organisations build high-performing teams — through fulltime recruitment, contingent staffing, RPO, executive hiring and TA / workforce advisory.</p>
+        <p class="lede">Varenix Tech Private Limited helps organisations build high-performing teams — through fulltime recruitment, contingent staffing, RPO, executive search and TA / workforce advisory.</p>
         <div class="hero-cta">
           <a class="btn btn-navy" href="#contact">Talk to Our Team →</a>
         </div>
@@ -1815,7 +2009,7 @@ footer{padding-top:44px}
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">How We Work</span>
-        <h2>A Clear Path from Brief to Onboarded.</h2>
+        <h2>A Clear Path from Brief to Onboard.</h2>
         <p>Every engagement follows the same disciplined rhythm, so you always know what happens next.</p>
       </div>
       <div class="steps">
@@ -2346,7 +2540,7 @@ footer{padding-top:44px}
     <div class="wrap">
       <div class="sec-head">
         <span class="eyebrow">How We Work</span>
-        <h2>A Clear Path from Brief to Onboarded.</h2>
+        <h2>A Clear Path from Brief to Onboard.</h2>
         <p>Every engagement follows the same disciplined rhythm, so you always know what happens next.</p>
       </div>
       <div class="steps">
